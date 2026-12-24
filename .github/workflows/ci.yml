@@ -6,31 +6,39 @@ on:
   pull_request:
     branches: [main]
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  verify:
-    name: Verify Corpus, Core, UI & Contracts
-    runs-on: macos-15
+  verify-corpus-and-contracts:
+    name: Verify Corpus, Curator, Contracts & SRE Audit
+    runs-on: ubuntu-latest
+    outputs:
+      has_swift: ${{ steps.detect.outputs.has_swift }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Detect Swift / Xcode Targets
+        id: detect
+        run: |
+          if [ -f Package.swift ] || [ -f DeyisApp.xcodeproj/project.pbxproj ]; then
+            echo "has_swift=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_swift=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Verify Python & SQLite
         run: |
           python3 --version
           sqlite3 --version
-          swift --version
 
       - name: Build & Verify Bundled SQLite Corpus (Size & Golden Vectors)
         if: hashFiles('scripts/build_db.py') != ''
         run: |
           python3 scripts/build_db.py --input data/sayings.json --output Sources/DeyisCore/Resources/sayings.sqlite
           python3 scripts/verify_db.py --input data/sayings.json --db Sources/DeyisCore/Resources/sayings.sqlite --schema contracts/saying_schema_v1.json --vectors contracts/golden_vectors.json
-
-      - name: Build & Test Swift Package (Zero External Dependencies)
-        if: hashFiles('Package.swift') != ''
-        run: |
-          swift build
-          swift test --parallel
 
       - name: Run Curator & Scraper Digital Twin Tests
         if: hashFiles('tests/curator/test_curator.py') != ''
@@ -46,6 +54,29 @@ jobs:
         if: hashFiles('factory/holdouts/run_holdouts.py') != ''
         run: |
           python3 factory/holdouts/run_holdouts.py
+
+  verify-swift-and-ios:
+    name: Build & Test Swift 6 Package & iOS App
+    needs: verify-corpus-and-contracts
+    if: needs.verify-corpus-and-contracts.outputs.has_swift == 'true'
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 16+ (Swift 6)
+        run: |
+          XCODE_APP=$(ls -d /Applications/Xcode_16*.app /Applications/Xcode_26*.app /Applications/Xcode.app 2>/dev/null | head -n 1)
+          echo "Using Xcode: $XCODE_APP"
+          sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          swift --version
+          xcodebuild -version
+
+      - name: Build & Test Swift Package (Zero External Dependencies)
+        if: hashFiles('Package.swift') != ''
+        run: |
+          swift build
+          swift test --parallel
 
       - name: Build Native iOS App (Simulator) & Verify Bundle Size
         if: hashFiles('DeyisApp.xcodeproj/project.pbxproj') != ''
