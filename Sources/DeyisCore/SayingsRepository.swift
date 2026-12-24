@@ -23,6 +23,9 @@ public final class SayingsRepository: @unchecked Sendable {
 
     private let lock = NSLock()
     private var db: OpaquePointer?
+    private var selectByIDStmt: OpaquePointer?
+    private let allIDs: [Int]
+    private let idsByMood: [SayingMood: [Int]]
     public let telemetry: DeyisTelemetry
 
     /// Opens the pre-compiled read-only `sayings.sqlite` bundled inside `DeyisCore`.
@@ -43,7 +46,7 @@ public final class SayingsRepository: @unchecked Sendable {
     public init(databasePath: String, telemetry: DeyisTelemetry = .production) throws {
         self.telemetry = telemetry
 
-        let handle: OpaquePointer = try telemetry.measure(operation: .dbOpen) {
+        let initialized: (OpaquePointer, OpaquePointer, [Int], [SayingMood: [Int]]) = try telemetry.measure(operation: .dbOpen) {
             var connection: OpaquePointer?
             let flags = SQLITE_OPEN_READONLY | SQLITE_OPEN_NOMUTEX
             let openRC = sqlite3_open_v2(databasePath, &connection, flags, nil)
@@ -55,13 +58,22 @@ public final class SayingsRepository: @unchecked Sendable {
                 throw DeyisCoreError.databaseOpenFailed(code: openRC, message: message)
             }
 
+            var preparedByID: OpaquePointer?
             do {
                 try SQLiteHelpers.executeSQL(opened, sql: "PRAGMA query_only = ON;")
                 try SQLiteHelpers.executeSQL(opened, sql: "PRAGMA mmap_size = 2097152;")
-                // Validate that the file is a readable SQLite database containing the `sayings` schema.
-                _ = try SQLiteHelpers.querySingleInt(opened, sql: "SELECT COUNT(*) FROM sayings;")
-                return opened
+                // Validate the read-only schema and build immutable O(1) ID + mood indices once.
+                let (ids, moodIndex) = try Self.loadImmutableIndices(db: opened)
+                let byIDSQL = "SELECT \(Self.selectColumns) FROM sayings WHERE id = ?1 LIMIT 1;"
+                preparedByID = try SQLiteHelpers.prepare(opened, sql: byIDSQL)
+                guard let prepared = preparedByID else {
+                    throw DeyisCoreError.databaseOpenFailed(code: SQLITE_ERROR, message: "Failed to prepare by-ID statement")
+                }
+                return (opened, prepared, ids, moodIndex)
             } catch {
+                if let preparedByID {
+                    sqlite3_finalize(preparedByID)
+                }
                 sqlite3_close_v2(opened)
                 if let coreError = error as? DeyisCoreError {
                     throw coreError
@@ -70,10 +82,16 @@ public final class SayingsRepository: @unchecked Sendable {
             }
         }
 
-        self.db = handle
+        self.db = initialized.0
+        self.selectByIDStmt = initialized.1
+        self.allIDs = initialized.2
+        self.idsByMood = initialized.3
     }
 
     deinit {
+        if let selectByIDStmt {
+            sqlite3_finalize(selectByIDStmt)
+        }
         if let db {
             sqlite3_close_v2(db)
         }
@@ -102,11 +120,7 @@ public final class SayingsRepository: @unchecked Sendable {
     public func saying(id: Int) throws -> Saying? {
         try telemetry.measure(operation: .fetchByID, resultCount: { $0 == nil ? 0 : 1 }, isFound: { $0 != nil }) {
             try withLockedDB { db in
-                let sql = "SELECT \(Self.selectColumns) FROM sayings WHERE id = ?1 LIMIT 1;"
-                let rows = try fetchSayings(db: db, sql: sql) { stmt in
-                    try SQLiteHelpers.bindInt(stmt, index: 1, value: id, db: db)
-                }
-                return rows.first
+                try fetchSayingByIDUnlocked(db: db, id: id)
             }
         }
     }
@@ -114,27 +128,22 @@ public final class SayingsRepository: @unchecked Sendable {
     /// Returns the deterministic daily saying for `date` using FNV-1a 64-bit hash of `YYYY-MM-DD`.
     public func dailySaying(for date: Date = Date(), calendar: Calendar = SayingsRepository.utcCalendar) throws -> Saying {
         try telemetry.measure(operation: .fetchDaily, resultCount: { _ in 1 }) {
-            try withLockedDB { db in
-                let total = try SQLiteHelpers.querySingleInt(db, sql: "SELECT COUNT(*) FROM sayings;")
-                guard total > 0 else {
-                    throw DeyisCoreError.emptyCorpus
-                }
+            guard !allIDs.isEmpty else {
+                throw DeyisCoreError.emptyCorpus
+            }
 
-                let components = calendar.dateComponents([.year, .month, .day], from: date)
-                let year = components.year ?? 1970
-                let month = components.month ?? 1
-                let day = components.day ?? 1
-                let dayKey = String(format: "%04d-%02d-%02d", year, month, day)
+            let components = calendar.dateComponents([.year, .month, .day], from: date)
+            let year = components.year ?? 1970
+            let month = components.month ?? 1
+            let day = components.day ?? 1
+            let dayKey = String(format: "%04d-%02d-%02d", year, month, day)
 
-                let hash = SQLiteHelpers.fnv1a64(dayKey)
-                let offset = Int(hash % UInt64(total))
+            let hash = SQLiteHelpers.fnv1a64(dayKey)
+            let offset = Int(hash % UInt64(allIDs.count))
+            let targetID = allIDs[offset]
 
-                let sql = "SELECT \(Self.selectColumns) FROM sayings ORDER BY id ASC LIMIT 1 OFFSET ?1;"
-                let rows = try fetchSayings(db: db, sql: sql) { stmt in
-                    try SQLiteHelpers.bindInt(stmt, index: 1, value: offset, db: db)
-                }
-
-                guard let selected = rows.first else {
+            return try withLockedDB { db in
+                guard let selected = try fetchSayingByIDUnlocked(db: db, id: targetID) else {
                     throw DeyisCoreError.emptyCorpus
                 }
                 return selected
@@ -265,52 +274,29 @@ public final class SayingsRepository: @unchecked Sendable {
     }
 
     /// Draws a random saying, optionally filtered by `mood` and excluding `excludingIDs`.
+    ///
+    /// Uses the immutable in-memory ID/mood index for O(1) candidate selection followed by
+    /// a direct primary-key SQLite lookup, avoiding full-table `ORDER BY RANDOM()` scans.
     public func randomSaying(excludingIDs: Set<Int> = [], mood: SayingMood? = nil) throws -> Saying? {
         try telemetry.measure(operation: .fetchRandom, resultCount: { $0 == nil ? 0 : 1 }, isFound: { $0 != nil }) {
-            try withLockedDB { db in
-                let sortedExclusions = excludingIDs.sorted()
-                var clauses: [String] = []
-                var nextIndex: Int32 = 1
-                var moodIndex: Int32?
+            let pool: [Int] = if let mood {
+                idsByMood[mood] ?? []
+            } else {
+                allIDs
+            }
 
-                if mood != nil {
-                    clauses.append("(',' || REPLACE(moods, ' ', '') || ',') LIKE ?\(nextIndex)")
-                    moodIndex = nextIndex
-                    nextIndex += 1
-                }
+            let targetID: Int
+            if excludingIDs.isEmpty {
+                guard !pool.isEmpty else { return nil }
+                targetID = pool[Int.random(in: 0..<pool.count)]
+            } else {
+                let eligible = pool.filter { !excludingIDs.contains($0) }
+                guard !eligible.isEmpty else { return nil }
+                targetID = eligible[Int.random(in: 0..<eligible.count)]
+            }
 
-                let exclusionStartIndex = nextIndex
-                if !sortedExclusions.isEmpty {
-                    let placeholders = (0..<sortedExclusions.count)
-                        .map { "?\(Int(exclusionStartIndex) + $0)" }
-                        .joined(separator: ", ")
-                    clauses.append("id NOT IN (\(placeholders))")
-                }
-
-                let whereClause = clauses.isEmpty ? "" : "WHERE \(clauses.joined(separator: " AND "))"
-                let sql = """
-                    SELECT \(Self.selectColumns)
-                    FROM sayings
-                    \(whereClause)
-                    ORDER BY RANDOM()
-                    LIMIT 1;
-                    """
-
-                let rows = try fetchSayings(db: db, sql: sql) { stmt in
-                    if let mood, let moodIndex {
-                        let pattern = "%," + mood.rawValue + ",%"
-                        try SQLiteHelpers.bindText(stmt, index: moodIndex, value: pattern, db: db)
-                    }
-                    for (offset, excludedID) in sortedExclusions.enumerated() {
-                        try SQLiteHelpers.bindInt(
-                            stmt,
-                            index: exclusionStartIndex + Int32(offset),
-                            value: excludedID,
-                            db: db
-                        )
-                    }
-                }
-                return rows.first
+            return try withLockedDB { db in
+                try fetchSayingByIDUnlocked(db: db, id: targetID)
             }
         }
     }
@@ -343,7 +329,6 @@ public final class SayingsRepository: @unchecked Sendable {
     public func generateQuizQuestion(excludingIDs: Set<Int> = [], seed: UInt64? = nil) throws -> QuizQuestion {
         try telemetry.measure(operation: .generateQuiz, resultCount: { _ in 1 }) {
             try withLockedDB { db in
-                let allIDs = try fetchAllIDs(db: db)
                 guard allIDs.count >= 3 else {
                     throw DeyisCoreError.insufficientQuizOptions(available: allIDs.count)
                 }
@@ -422,22 +407,50 @@ public final class SayingsRepository: @unchecked Sendable {
         return try body(db)
     }
 
-    private func fetchAllIDs(db: OpaquePointer) throws -> [Int] {
-        let statement = try SQLiteHelpers.prepare(db, sql: "SELECT id FROM sayings ORDER BY id ASC;")
+    private static func loadImmutableIndices(db: OpaquePointer) throws -> ([Int], [SayingMood: [Int]]) {
+        let statement = try SQLiteHelpers.prepare(db, sql: "SELECT id, moods FROM sayings ORDER BY id ASC;")
         defer { sqlite3_finalize(statement) }
 
         var ids: [Int] = []
+        var moodMap: [SayingMood: [Int]] = [:]
         while true {
             let rc = sqlite3_step(statement)
             if rc == SQLITE_ROW {
-                ids.append(SQLiteHelpers.columnInt(statement, index: 0))
+                let id = SQLiteHelpers.columnInt(statement, index: 0)
+                let rawMoods = SQLiteHelpers.columnText(statement, index: 1)
+                ids.append(id)
+                for token in rawMoods.split(separator: ",") {
+                    let normalized = token.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+                    if let mood = SayingMood(rawValue: normalized) {
+                        moodMap[mood, default: []].append(id)
+                    }
+                }
             } else if rc == SQLITE_DONE {
                 break
             } else {
                 throw DeyisCoreError.statementExecutionFailed(code: rc, message: SQLiteHelpers.errorMessage(db))
             }
         }
-        return ids
+        return (ids, moodMap)
+    }
+
+    private func fetchSayingByIDUnlocked(db: OpaquePointer, id: Int) throws -> Saying? {
+        guard let stmt = selectByIDStmt else {
+            throw DeyisCoreError.invalidState("Prepared by-ID statement is unavailable.")
+        }
+        defer {
+            sqlite3_reset(stmt)
+            sqlite3_clear_bindings(stmt)
+        }
+        try SQLiteHelpers.bindInt(stmt, index: 1, value: id, db: db)
+        let rc = sqlite3_step(stmt)
+        if rc == SQLITE_ROW {
+            return decodeSayingRow(stmt)
+        } else if rc == SQLITE_DONE {
+            return nil
+        } else {
+            throw DeyisCoreError.statementExecutionFailed(code: rc, message: SQLiteHelpers.errorMessage(db))
+        }
     }
 
     private func fetchSayings(

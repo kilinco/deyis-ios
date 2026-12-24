@@ -51,7 +51,7 @@ private func p99Milliseconds(_ samplesSeconds: [Double]) -> Double {
     return sorted[max(0, index)] * 1000.0
 }
 
-@Suite("Telemetry & Latency Budgets")
+@Suite("Telemetry & Latency Budgets", .serialized)
 struct TelemetryAndPerformanceTests {
     @Test("Telemetry enums, metric names, and latency buckets match golden_vectors.json verbatim")
     func matchesTelemetryContract() throws {
@@ -156,16 +156,18 @@ struct TelemetryAndPerformanceTests {
         let repo = try SayingsRepository(databaseURL: fixture.sayingsDBURL, telemetry: telemetry)
         let store = try UserStateStore(databaseURL: fixture.userStateDBURL, telemetry: telemetry)
 
-        // Warm up once
-        _ = try repo.dailySaying(for: Date(timeIntervalSince1970: 1_766_534_400))
-        _ = try repo.search(query: "agac")
-        _ = try repo.randomSaying(mood: .patience)
-        _ = try store.toggleBookmark(sayingID: 1)
+        // Warm up SQLite page cache and prepared statements before micro-timing
+        let baseDate = Date(timeIntervalSince1970: 1_766_534_400)
+        for warmup in 0..<5 {
+            _ = try repo.dailySaying(for: baseDate.addingTimeInterval(Double(warmup) * 86_400))
+            _ = try repo.search(query: warmup.isMultiple(of: 2) ? "agac" : "lake")
+            _ = try repo.randomSaying(mood: .patience)
+            _ = try store.toggleBookmark(sayingID: (warmup % 10) + 1)
+        }
 
         sink.reset()
 
         let iterations = 100
-        let baseDate = Date(timeIntervalSince1970: 1_766_534_400)
         for i in 0..<iterations {
             _ = try repo.dailySaying(for: baseDate.addingTimeInterval(Double(i) * 86_400))
             _ = try repo.search(query: i.isMultiple(of: 2) ? "agac" : "lake")
