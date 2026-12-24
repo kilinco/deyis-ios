@@ -1,0 +1,88 @@
+# Prometheus behavioral rule test suite for deyis-core multi-window burn-rate alerts.
+# Run with: promtool test rules monitoring/deyis-core-alerts.test.yaml
+rule_files:
+  - deyis-core-alerts.yaml
+
+evaluation_interval: 1m
+
+tests:
+  # 1. Fast availability error-budget burn (> 14.4x with >= 5 bad events in 5m)
+  #    98 ok/s + 2 error/s = 100 req/s total -> 2.0% error ratio = 20.0x burn on 99.9% SLO.
+  #    Bad events in 5m = 2 * 300 = 600 (>= 5 guardrail).
+  - interval: 1m
+    input_series:
+      - series: 'deyis_db_queries_total{service="deyis-core", operation="search_fts", outcome="ok"}'
+        values: '0+5880x70'
+      - series: 'deyis_db_queries_total{service="deyis-core", operation="search_fts", outcome="error"}'
+        values: '0+120x70'
+    alert_rule_test:
+      - eval_time: 65m
+        alertname: DeyisCoreAvailabilityErrorBudgetBurnCritical
+        exp_alerts:
+          - exp_labels:
+              service: deyis-core
+              slo: availability
+              severity: critical
+            exp_annotations:
+              summary: "deyis-core datastore error budget burning fast (20.0x)"
+              description: "deyis-core SQLite availability is burning its 30d 99.9% budget at 20.0x."
+              runbook_url: "docs/runbooks/deyis-core.md"
+      - eval_time: 65m
+        alertname: DeyisCoreNoTraffic
+        exp_alerts: []
+
+  # 2. Single stray error at low traffic (< 5 bad events in 5m) -> guardrail prevents false page.
+  #    1 ok/min with only 1 error in the 5m window (and 3 errors total across 1h):
+  #    both 5m and 1h burn ratios exceed 14.4x, but bad events in 5m (~1.25) < 5
+  #    and bad events in 30m (~2) < 10, so no critical page fires.
+  - interval: 1m
+    input_series:
+      - series: 'deyis_db_queries_total{service="deyis-core", operation="fetch_daily", outcome="ok"}'
+        values: '0+1x70'
+      - series: 'deyis_db_queries_total{service="deyis-core", operation="fetch_daily", outcome="error"}'
+        values: '0x19 1x19 2x21 3x9'
+    alert_rule_test:
+      - eval_time: 65m
+        alertname: DeyisCoreAvailabilityErrorBudgetBurnCritical
+        exp_alerts: []
+
+  # 3. Fast latency error-budget burn (> 5ms ratio exceeding 14.4x with >= 5 slow events in 5m).
+  #    98 fast (<= 5ms) ok/s out of 100 total ok/s -> 2.0% slow (> 5ms) = 20.0x burn on 99.9% SLO.
+  #    Slow events in 5m = 2 * 300 = 600 (>= 5 guardrail).
+  - interval: 1m
+    input_series:
+      - series: 'deyis_db_query_duration_seconds_bucket{service="deyis-core", operation="search_fts", outcome="ok", le="0.005"}'
+        values: '0+5880x70'
+      - series: 'deyis_db_query_duration_seconds_bucket{service="deyis-core", operation="search_fts", outcome="ok", le="+Inf"}'
+        values: '0+6000x70'
+    alert_rule_test:
+      - eval_time: 65m
+        alertname: DeyisCoreLatencyErrorBudgetBurnCritical
+        exp_alerts:
+          - exp_labels:
+              service: deyis-core
+              slo: latency
+              severity: critical
+            exp_annotations:
+              summary: "deyis-core SQLite latency > 5ms fast burn (20.0x)"
+              description: "Local datastore queries exceeding 5ms SLO at 20.0x burn rate."
+              runbook_url: "docs/runbooks/deyis-core.md"
+
+  # 4. Zero traffic for > 5m -> fires DeyisCoreNoTraffic dead-man's-switch alert.
+  #    Flat counter produces rate5m == 0, triggering vector(1) unless on() (sum(...) > 0).
+  - interval: 1m
+    input_series:
+      - series: 'deyis_db_queries_total{service="deyis-core", operation="fetch_daily", outcome="ok"}'
+        values: '100x15'
+    alert_rule_test:
+      - eval_time: 10m
+        alertname: DeyisCoreNoTraffic
+        exp_alerts:
+          - exp_labels:
+              service: deyis-core
+              slo: availability
+              severity: critical
+            exp_annotations:
+              summary: "deyis-core telemetry receiving zero query traffic"
+              description: "SLO burn-rate ratios evaluate to NaN with zero traffic (value=1); verify telemetry export."
+              runbook_url: "docs/runbooks/deyis-core.md"
