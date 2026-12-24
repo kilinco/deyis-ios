@@ -59,7 +59,7 @@ jobs:
     name: Build & Test Swift 6 Package & iOS App
     needs: verify-corpus-and-contracts
     if: needs.verify-corpus-and-contracts.outputs.has_swift == 'true'
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
