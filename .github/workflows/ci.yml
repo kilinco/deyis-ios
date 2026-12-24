@@ -32,6 +32,11 @@ jobs:
           swift build
           swift test --parallel
 
+      - name: Run Curator & Scraper Digital Twin Tests
+        if: hashFiles('tests/curator/test_curator.py') != ''
+        run: |
+          python3 -m unittest discover -s tests/curator -v
+
       - name: Verify SRE Observability & Telemetry Audit
         if: hashFiles('scripts/audit_observability.py') != ''
         run: |
