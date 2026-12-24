@@ -1,0 +1,172 @@
+groups:
+  - name: deyis_core_availability_slo_recording_short
+    interval: 30s
+    rules:
+      - record: slo:sli_total:rate5m
+        labels:
+          service: deyis-core
+          slo: availability
+        expr: |
+          sum(rate(deyis_db_queries_total{service="deyis-core"}[5m]))
+
+      - record: slo:sli_bad:rate5m
+        labels:
+          service: deyis-core
+          slo: availability
+        expr: |
+          sum(rate(deyis_db_queries_total{service="deyis-core", outcome="error"}[5m]))
+          or (sum(rate(deyis_db_queries_total{service="deyis-core"}[5m])) * 0)
+
+      - record: slo:sli_error:ratio_rate5m
+        expr: |
+          slo:sli_bad:rate5m{service="deyis-core", slo="availability"}
+          / (slo:sli_total:rate5m{service="deyis-core", slo="availability"} > 0)
+
+      - record: slo:sli_error:ratio_rate30m
+        expr: |
+          avg_over_time(slo:sli_bad:rate5m{service="deyis-core", slo="availability"}[30m])
+          / (avg_over_time(slo:sli_total:rate5m{service="deyis-core", slo="availability"}[30m]) > 0)
+
+      - record: slo:sli_error:ratio_rate1h
+        expr: |
+          avg_over_time(slo:sli_bad:rate5m{service="deyis-core", slo="availability"}[1h])
+          / (avg_over_time(slo:sli_total:rate5m{service="deyis-core", slo="availability"}[1h]) > 0)
+
+      - record: slo:sli_error:ratio_rate2h
+        expr: |
+          avg_over_time(slo:sli_bad:rate5m{service="deyis-core", slo="availability"}[2h])
+          / (avg_over_time(slo:sli_total:rate5m{service="deyis-core", slo="availability"}[2h]) > 0)
+
+      - record: slo:sli_error:ratio_rate6h
+        expr: |
+          avg_over_time(slo:sli_bad:rate5m{service="deyis-core", slo="availability"}[6h])
+          / (avg_over_time(slo:sli_total:rate5m{service="deyis-core", slo="availability"}[6h]) > 0)
+
+  - name: deyis_core_availability_slo_recording_long
+    interval: 5m
+    rules:
+      - record: slo:sli_error:ratio_rate1d
+        expr: |
+          avg_over_time(slo:sli_bad:rate5m{service="deyis-core", slo="availability"}[1d])
+          / (avg_over_time(slo:sli_total:rate5m{service="deyis-core", slo="availability"}[1d]) > 0)
+
+      - record: slo:sli_error:ratio_rate3d
+        expr: |
+          avg_over_time(slo:sli_bad:rate5m{service="deyis-core", slo="availability"}[3d])
+          / (avg_over_time(slo:sli_total:rate5m{service="deyis-core", slo="availability"}[3d]) > 0)
+
+  - name: deyis_core_latency_slo_recording
+    interval: 30s
+    rules:
+      - record: slo:sli_total:rate5m
+        labels:
+          service: deyis-core
+          slo: latency
+        expr: |
+          sum(rate(deyis_db_query_duration_seconds_bucket{service="deyis-core", outcome="ok", le="+Inf"}[5m]))
+
+      - record: slo:sli_bad:rate5m
+        labels:
+          service: deyis-core
+          slo: latency
+        expr: |
+          (
+            sum(rate(deyis_db_query_duration_seconds_bucket{service="deyis-core", outcome="ok", le="+Inf"}[5m]))
+            - sum(rate(deyis_db_query_duration_seconds_bucket{service="deyis-core", outcome="ok", le="0.005"}[5m]))
+          )
+          or (sum(rate(deyis_db_query_duration_seconds_bucket{service="deyis-core", outcome="ok", le="+Inf"}[5m])) * 0)
+
+      - record: slo:sli_error:ratio_rate5m
+        expr: |
+          slo:sli_bad:rate5m{service="deyis-core", slo="latency"}
+          / (slo:sli_total:rate5m{service="deyis-core", slo="latency"} > 0)
+
+      - record: slo:sli_error:ratio_rate1h
+        expr: |
+          avg_over_time(slo:sli_bad:rate5m{service="deyis-core", slo="latency"}[1h])
+          / (avg_over_time(slo:sli_total:rate5m{service="deyis-core", slo="latency"}[1h]) > 0)
+
+  - name: deyis_core_slo_alerts
+    interval: 30s
+    rules:
+      - alert: DeyisCoreAvailabilityErrorBudgetBurnCritical
+        expr: |
+          (
+            (slo:sli_error:ratio_rate1h{service="deyis-core", slo="availability"} / 0.001) > 14.4
+            and
+            (slo:sli_error:ratio_rate5m{service="deyis-core", slo="availability"} / 0.001) > 14.4
+            and
+            (slo:sli_bad:rate5m{service="deyis-core", slo="availability"} * 300) >= 5
+          )
+          or
+          (
+            (slo:sli_error:ratio_rate6h{service="deyis-core", slo="availability"} / 0.001) > 6
+            and
+            (slo:sli_error:ratio_rate30m{service="deyis-core", slo="availability"} / 0.001) > 6
+            and
+            (avg_over_time(slo:sli_bad:rate5m{service="deyis-core", slo="availability"}[30m]) * 1800) >= 10
+          )
+        for: 0m
+        labels:
+          service: deyis-core
+          slo: availability
+          severity: critical
+        annotations:
+          summary: "deyis-core datastore error budget burning fast ({{ $value | printf \"%.1f\" }}x)"
+          description: "deyis-core SQLite availability is burning its 30d 99.9% budget at {{ $value | printf \"%.1f\" }}x."
+          runbook_url: "docs/runbooks/deyis-core.md"
+
+      - alert: DeyisCoreAvailabilityErrorBudgetBurnWarning
+        expr: |
+          (
+            (slo:sli_error:ratio_rate1d{service="deyis-core", slo="availability"} / 0.001) > 3
+            and
+            (slo:sli_error:ratio_rate2h{service="deyis-core", slo="availability"} / 0.001) > 3
+          )
+          or
+          (
+            (slo:sli_error:ratio_rate3d{service="deyis-core", slo="availability"} / 0.001) > 1
+            and
+            (slo:sli_error:ratio_rate6h{service="deyis-core", slo="availability"} / 0.001) > 1
+          )
+        for: 15m
+        labels:
+          service: deyis-core
+          slo: availability
+          severity: warning
+        annotations:
+          summary: "deyis-core datastore sustained error budget burn ({{ $value | printf \"%.1f\" }}x)"
+          description: "deyis-core SQLite availability is burning its 30d 99.9% budget at {{ $value | printf \"%.1f\" }}x."
+          runbook_url: "docs/runbooks/deyis-core.md"
+
+      - alert: DeyisCoreLatencyErrorBudgetBurnCritical
+        expr: |
+          (slo:sli_error:ratio_rate1h{service="deyis-core", slo="latency"} / 0.001) > 14.4
+          and
+          (slo:sli_error:ratio_rate5m{service="deyis-core", slo="latency"} / 0.001) > 14.4
+          and
+          (slo:sli_bad:rate5m{service="deyis-core", slo="latency"} * 300) >= 5
+        for: 0m
+        labels:
+          service: deyis-core
+          slo: latency
+          severity: critical
+        annotations:
+          summary: "deyis-core SQLite latency > 5ms fast burn ({{ $value | printf \"%.1f\" }}x)"
+          description: "Local datastore queries exceeding 5ms SLO at {{ $value | printf \"%.1f\" }}x burn rate."
+          runbook_url: "docs/runbooks/deyis-core.md"
+
+      - alert: DeyisCoreNoTraffic
+        expr: |
+          vector(1)
+          unless on()
+          (sum(slo:sli_total:rate5m{service="deyis-core", slo="availability"}) > 0)
+        for: 5m
+        labels:
+          service: deyis-core
+          slo: availability
+          severity: critical
+        annotations:
+          summary: "deyis-core telemetry receiving zero query traffic"
+          description: "SLO burn-rate ratios evaluate to NaN with zero traffic (value={{ $value }}); verify telemetry export."
+          runbook_url: "docs/runbooks/deyis-core.md"

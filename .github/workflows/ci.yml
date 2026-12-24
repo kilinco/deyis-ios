@@ -1,0 +1,58 @@
+name: Deyis Software Factory CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    name: Verify Corpus, Core, UI & Contracts
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify Python & SQLite
+        run: |
+          python3 --version
+          sqlite3 --version
+          swift --version
+
+      - name: Build & Verify Bundled SQLite Corpus (Size & Golden Vectors)
+        if: hashFiles('scripts/build_db.py') != ''
+        run: |
+          python3 scripts/build_db.py --input data/sayings.json --output Sources/DeyisCore/Resources/sayings.sqlite
+          python3 scripts/verify_db.py --input data/sayings.json --db Sources/DeyisCore/Resources/sayings.sqlite --schema contracts/saying_schema_v1.json --vectors contracts/golden_vectors.json
+
+      - name: Build & Test Swift Package (Zero External Dependencies)
+        if: hashFiles('Package.swift') != ''
+        run: |
+          swift build
+          swift test --parallel
+
+      - name: Verify SRE Observability & Telemetry Audit
+        if: hashFiles('scripts/audit_observability.py') != ''
+        run: |
+          python3 scripts/audit_observability.py
+
+      - name: Run Independent Holdout Scenarios
+        if: hashFiles('factory/holdouts/run_holdouts.py') != ''
+        run: |
+          python3 factory/holdouts/run_holdouts.py
+
+      - name: Build Native iOS App (Simulator) & Verify Bundle Size
+        if: hashFiles('DeyisApp.xcodeproj/project.pbxproj') != ''
+        run: |
+          xcodebuild \
+            -project DeyisApp.xcodeproj \
+            -scheme DeyisApp \
+            -destination 'generic/platform=iOS Simulator' \
+            -configuration Release \
+            CODE_SIGNING_ALLOWED=NO \
+            build \
+            CONFIGURATION_BUILD_DIR="$RUNNER_TEMP/DeyisAppBuild"
+          APP_BYTES=$(du -sk "$RUNNER_TEMP/DeyisAppBuild/DeyisApp.app" | awk '{print $1}')
+          echo "Built DeyisApp.app size: ${APP_BYTES} KB"
+          test "$APP_BYTES" -le 4096

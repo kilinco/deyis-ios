@@ -1,0 +1,132 @@
+{
+  "contract_version": 1,
+  "budgets": {
+    "max_sqlite_bytes": 262144,
+    "min_sayings_count": 120,
+    "daily_saying_p99_ms": 5.0,
+    "search_p99_ms": 3.0,
+    "random_draw_p99_ms": 2.0,
+    "bookmark_toggle_p99_ms": 3.0
+  },
+  "turkish_normalization_vectors": [
+    {
+      "input": "Ağaç yaşken eğilir.",
+      "expected": "agac yasken egilir"
+    },
+    {
+      "input": "Gözden ırak olan gönülden de ırak olur.",
+      "expected": "gozden irak olan gonulden de irak olur"
+    },
+    {
+      "input": "İyilik yap, denize at; balık bilmezse Halik bilir.",
+      "expected": "iyilik yap denize at balik bilmezse halik bilir"
+    },
+    {
+      "input": "Işık ve İstanbul: ÇİĞÖŞÜ çığöşü ÂâÎîÛû!",
+      "expected": "isik ve istanbul cigosu cigosu aaiiuu"
+    },
+    {
+      "input": "   Damlaya   damlaya—göl   olur...  ",
+      "expected": "damlaya damlaya gol olur"
+    },
+    {
+      "input": "",
+      "expected": ""
+    },
+    {
+      "input": "!!! --- ???",
+      "expected": ""
+    }
+  ],
+  "required_classic_sayings": [
+    {
+      "slug": "damlaya-damlaya-gol-olur",
+      "search_queries": ["damlaya", "gol", "lake", "drop"],
+      "expected_theme": "sabir"
+    },
+    {
+      "slug": "agac-yasken-egilir",
+      "search_queries": ["agac", "yasken", "egilir", "tree"],
+      "expected_theme": "bilgelik"
+    },
+    {
+      "slug": "sakla-samani-gelir-zamani",
+      "search_queries": ["saman", "zamani", "hay", "save"],
+      "expected_theme": "tedbir"
+    },
+    {
+      "slug": "dost-kara-gunde-belli-olur",
+      "search_queries": ["dost", "kara gun", "friend"],
+      "expected_theme": "dostluk"
+    },
+    {
+      "slug": "emeksiz-yemek-olmaz",
+      "search_queries": ["emeksiz", "yemek", "effort"],
+      "expected_theme": "emek"
+    },
+    {
+      "slug": "gozden-irak-olan-gonulden-de-irak-olur",
+      "search_queries": ["gozden", "irak", "gonulden", "sight"],
+      "expected_theme": "gonul"
+    }
+  ],
+  "daily_saying_determinism_dates": [
+    "2026-01-01",
+    "2026-06-15",
+    "2026-12-24",
+    "2027-03-21"
+  ],
+  "telemetry_contract": {
+    "required_metrics": [
+      "deyis_db_queries_total",
+      "deyis_db_query_duration_seconds"
+    ],
+    "required_latency_buckets_seconds": [
+      0.001,
+      0.002,
+      0.005,
+      0.01,
+      0.025,
+      0.05,
+      0.1
+    ],
+    "allowed_label_keys": [
+      "operation",
+      "outcome"
+    ],
+    "allowed_operations": [
+      "db_open",
+      "fetch_all",
+      "fetch_by_id",
+      "fetch_daily",
+      "search_fts",
+      "fetch_by_theme",
+      "fetch_by_mood",
+      "fetch_random",
+      "fetch_related",
+      "generate_quiz",
+      "toggle_bookmark",
+      "list_bookmarks",
+      "record_view",
+      "list_history",
+      "record_quiz_answer",
+      "fetch_quiz_stats"
+    ],
+    "allowed_outcomes": [
+      "ok",
+      "not_found",
+      "error"
+    ],
+    "banned_label_keys": [
+      "user_id",
+      "saying_id",
+      "query",
+      "search_query",
+      "slug",
+      "error_message",
+      "request_id",
+      "trace_id",
+      "session_id"
+    ]
+  }
+}

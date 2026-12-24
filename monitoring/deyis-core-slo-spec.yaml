@@ -1,0 +1,30 @@
+apiVersion: openslo/v1
+kind: SLO
+metadata:
+  name: deyis-core-latency
+  displayName: "deyis-core Local SQLite Latency (99.9% <= 5ms / 30d)"
+spec:
+  service: deyis-core
+  timeWindow:
+    - duration: 30d
+      isRolling: true
+  budgetingMethod: Occurrences
+  indicator:
+    metadata:
+      name: deyis-core-latency-sli
+    spec:
+      ratioMetric:
+        counter: true
+        good:
+          metricSource:
+            type: Prometheus
+            spec:
+              query: sum(rate(deyis_db_query_duration_seconds_bucket{service="deyis-core", outcome="ok", le="0.005"}[5m]))
+        total:
+          metricSource:
+            type: Prometheus
+            spec:
+              query: sum(rate(deyis_db_query_duration_seconds_bucket{service="deyis-core", outcome="ok", le="+Inf"}[5m]))
+  objectives:
+    - displayName: "99.9% of successful local SQLite queries complete within 5ms"
+      target: 0.999

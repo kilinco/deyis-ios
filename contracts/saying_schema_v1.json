@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deyis.local/contracts/saying_schema_v1.json",
+  "title": "Deyis Saying Corpus v1",
+  "description": "Immutable v1 contract for curated Turkish sayings compiled into sayings.sqlite. Additive-only changes allowed within v1.",
+  "type": "object",
+  "required": ["schema_version", "sayings"],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "sayings": {
+      "type": "array",
+      "minItems": 120,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "text_tr",
+          "literal_en",
+          "meaning_tr",
+          "meaning_en",
+          "origin_tr",
+          "origin_en",
+          "example_tr",
+          "example_en",
+          "theme",
+          "kind",
+          "moods",
+          "related_ids"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "integer", "minimum": 1 },
+          "slug": { "type": "string", "pattern": "^[a-z0-9-]+$", "minLength": 3, "maxLength": 96 },
+          "text_tr": { "type": "string", "minLength": 5, "maxLength": 160 },
+          "literal_en": { "type": "string", "minLength": 5, "maxLength": 200 },
+          "meaning_tr": { "type": "string", "minLength": 15, "maxLength": 500 },
+          "meaning_en": { "type": "string", "minLength": 15, "maxLength": 500 },
+          "origin_tr": { "type": "string", "minLength": 10, "maxLength": 400 },
+          "origin_en": { "type": "string", "minLength": 10, "maxLength": 400 },
+          "example_tr": { "type": "string", "minLength": 10, "maxLength": 300 },
+          "example_en": { "type": "string", "minLength": 10, "maxLength": 300 },
+          "theme": {
+            "type": "string",
+            "enum": [
+              "sabir",
+              "bilgelik",
+              "dostluk",
+              "emek",
+              "tedbir",
+              "zaman",
+              "gonul",
+              "doga"
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["atasozu", "deyim"]
+          },
+          "moods": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "items": {
+              "type": "string",
+              "enum": [
+                "patience",
+                "fresh_start",
+                "friendship",
+                "hardship",
+                "wise_words",
+                "effort",
+                "caution",
+                "gratitude"
+              ]
+            }
+          },
+          "related_ids": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 5,
+            "items": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    }
+  }
+}
