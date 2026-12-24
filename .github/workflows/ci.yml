@@ -64,13 +64,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Select Xcode 16+ (Swift 6)
+      - name: Select Xcode with Swift 6 & iOS Simulator SDK
         run: |
-          XCODE_APP=$(ls -d /Applications/Xcode_16*.app /Applications/Xcode_26*.app /Applications/Xcode.app 2>/dev/null | head -n 1)
-          echo "Using Xcode: $XCODE_APP"
-          sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          SELECTED=""
+          for candidate in /Applications/Xcode.app $(ls -dr /Applications/Xcode_*.app 2>/dev/null); do
+            [ -d "$candidate/Contents/Developer" ] || continue
+            if DEVELOPER_DIR="$candidate/Contents/Developer" xcodebuild -showsdks 2>/dev/null | grep -q "iphonesimulator"; then
+              SELECTED="$candidate"
+              break
+            fi
+          done
+          if [ -n "$SELECTED" ]; then
+            echo "Using Xcode: $SELECTED"
+            sudo xcode-select -s "$SELECTED/Contents/Developer"
+          fi
           swift --version
           xcodebuild -version
+          xcodebuild -showsdks
 
       - name: Build & Test Swift Package (Zero External Dependencies)
         if: hashFiles('Package.swift') != ''
