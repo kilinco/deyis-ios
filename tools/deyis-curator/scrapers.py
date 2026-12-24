@@ -349,9 +349,69 @@ class WikiquoteEnScraper:
             return str(wt.get("*", ""))
         return str(wt or "")
 
+    LITERAL_LABELS = (
+        "literal:",
+        "literally:",
+        "lit.:",
+        "lit:",
+        "translation:",
+        "trans.:",
+        "english translation:",
+    )
+    MEANING_LABELS = (
+        "meaning:",
+        "figurative:",
+        "english equivalent:",
+        "equivalent:",
+        "explanation:",
+        "interpretation:",
+    )
+    ORIGIN_LABELS = ("origin:", "note:", "notes:", "context:")
+    IGNORED_LABELS = (
+        "source:",
+        "sources:",
+        "reference:",
+        "references:",
+        "citation:",
+        "cited in:",
+        "see also:",
+    )
+    COMMENTARY_MARKERS = (
+        "said by ",
+        "directed by ",
+        "quoted in ",
+        "attributed to ",
+        "written by ",
+    )
+    _YEAR_ATTRIB_RE = re.compile(r"\((?:1[5-9]\d{2}|20\d{2})\)")
+
+    @classmethod
+    def _is_immediate_translation_candidate(cls, raw_sub: str, cleaned_sub: str) -> bool:
+        """Accept an unlabeled immediate first sub-bullet only if clearly a translation."""
+        if not cleaned_sub or len(cleaned_sub) > 180:
+            return False
+        # Ignore quoted pop-culture excerpts or commentary lines
+        if raw_sub.startswith(('"', "“", "‘")) or cleaned_sub.startswith(('"', "“", "'", "‘")):
+            return False
+        lower = cleaned_sub.lower()
+        if any(marker in lower for marker in cls.COMMENTARY_MARKERS):
+            return False
+        if "..." in cleaned_sub or "…" in cleaned_sub or cls._YEAR_ATTRIB_RE.search(cleaned_sub):
+            return False
+        # Explicitly italicized translation bullet (''...'', not '''...''')
+        if (
+            raw_sub.startswith("''")
+            and not raw_sub.startswith("'''")
+            and raw_sub.endswith("''")
+        ):
+            return True
+        # Clean concise single-sentence unquoted gloss immediately after the proverb
+        return ":" not in cleaned_sub
+
     def parse_wikitext(self, wikitext: str, limit: int | None = None) -> list[Candidate]:
         candidates: list[Candidate] = []
         current: Candidate | None = None
+        seen_sub_bullet = False
         skip_section = False
 
         skip_headings = {"see also", "external links", "references", "sources", "notes"}
@@ -367,6 +427,7 @@ class WikiquoteEnScraper:
                 if current is not None:
                     candidates.append(current)
                     current = None
+                    seen_sub_bullet = False
                 continue
 
             if skip_section:
@@ -377,6 +438,7 @@ class WikiquoteEnScraper:
                 if current is not None:
                     candidates.append(current)
                     current = None
+                seen_sub_bullet = False
 
                 cleaned = clean_wikitext(line.lstrip("* ").strip())
                 if not cleaned or len(cleaned) < 5:
@@ -408,38 +470,38 @@ class WikiquoteEnScraper:
 
             # Sub-bullet annotations (** Translation:, ** Meaning:, ** Literal:, ** Equivalent:)
             if line.startswith("**") and current is not None:
-                sub = clean_wikitext(line.lstrip("* ").strip())
+                raw_sub = line.lstrip("* ").strip()
+                sub = clean_wikitext(raw_sub)
                 if not sub:
                     continue
+                is_first = not seen_sub_bullet
+                seen_sub_bullet = True
                 lower = sub.lower()
-                if lower.startswith(("literal:", "lit.:", "lit:", "translation:", "trans.:")):
+
+                if lower.startswith(self.IGNORED_LABELS):
+                    continue
+                if lower.startswith(self.LITERAL_LABELS):
                     val = sub.split(":", 1)[1].strip()
-                    if not current.literal_en:
+                    if val and not current.literal_en:
                         current.literal_en = val
-                elif lower.startswith(
-                    (
-                        "meaning:",
-                        "figurative:",
-                        "english equivalent:",
-                        "equivalent:",
-                        "explanation:",
-                        "interpretation:",
-                    )
+                elif lower.startswith(self.MEANING_LABELS):
+                    val = sub.split(":", 1)[1].strip()
+                    if val:
+                        if current.meaning_en:
+                            current.meaning_en = f"{current.meaning_en} {val}".strip()
+                        else:
+                            current.meaning_en = val
+                elif lower.startswith(self.ORIGIN_LABELS):
+                    val = sub.split(":", 1)[1].strip()
+                    if val:
+                        current.origin_en = val
+                elif (
+                    is_first
+                    and not current.literal_en
+                    and not current.meaning_en
+                    and self._is_immediate_translation_candidate(raw_sub, sub)
                 ):
-                    val = sub.split(":", 1)[1].strip()
-                    if current.meaning_en:
-                        current.meaning_en = f"{current.meaning_en} {val}".strip()
-                    else:
-                        current.meaning_en = val
-                elif lower.startswith(("origin:", "note:", "notes:", "context:")):
-                    val = sub.split(":", 1)[1].strip()
-                    current.origin_en = val
-                else:
-                    # Fallback: first untagged sub-bullet is literal, second is meaning
-                    if not current.literal_en:
-                        current.literal_en = sub
-                    elif not current.meaning_en:
-                        current.meaning_en = sub
+                    current.literal_en = sub
 
         if current is not None:
             candidates.append(current)

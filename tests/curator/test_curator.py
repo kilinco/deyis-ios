@@ -322,6 +322,60 @@ class TestScrapers(unittest.TestCase):
         self.assertEqual(cands[1].meaning_en, "A friend in need is a friend indeed.")
         self.assertEqual(cands[2].text_tr, "Emeksiz yemek olmaz")
 
+    def test_wikiquote_en_ignores_pop_culture_and_source_sub_bullets(self) -> None:
+        wikitext = """
+== A ==
+* ''Al elmaya taş atan çok olur.''
+** English equivalent: No enemies is a sign that fortune has forgotten you.
+** "Heh, heh... Thanks... You're nice. Umm... Can I ask... a question?"
+** Said by Child wearing Gyorg's mask in ''Majora's Mask'' (2000), directed by Eiji Aonuma
+** Source: Yurtbaşı (1993)
+* ''Demir tavında dövülür.''
+** ''You should hammer your iron when it is glowing hot.''
+** Figurative: Act at the right moment while conditions are favorable.
+* ''İt ürür, kervan yürür.''
+** Literally: The dog barks, the caravan walks on.
+** Explanation: Critics may complain, yet steady work moves forward.
+** "Unrelated commentary quote that must never overwrite literal or meaning."
+* ''Gözden ırak olan gönülden de ırak olur.''
+** "A quoted commentary line right below the proverb should not be treated as literal."
+"""
+        payload = json.dumps({"parse": {"wikitext": {"*": wikitext}}}).encode("utf-8")
+        client = self._make_client({"en.wikiquote.org/w/api.php": (200, payload)})
+        cands = scrapers.WikiquoteEnScraper(client).scrape()
+
+        self.assertEqual(len(cands), 4)
+
+        al_elma = cands[0]
+        self.assertEqual(al_elma.text_tr, "Al elmaya taş atan çok olur.")
+        self.assertEqual(al_elma.literal_en, "")
+        self.assertEqual(
+            al_elma.meaning_en,
+            "No enemies is a sign that fortune has forgotten you.",
+        )
+        self.assertNotIn("Heh, heh", al_elma.literal_en)
+        self.assertNotIn("Heh, heh", al_elma.meaning_en)
+        self.assertNotIn("Majora", al_elma.literal_en)
+        self.assertNotIn("Yurtbaşı", al_elma.literal_en)
+
+        demir = cands[1]
+        self.assertEqual(demir.literal_en, "You should hammer your iron when it is glowing hot.")
+        self.assertEqual(
+            demir.meaning_en,
+            "Act at the right moment while conditions are favorable.",
+        )
+
+        it_urur = cands[2]
+        self.assertEqual(it_urur.literal_en, "The dog barks, the caravan walks on.")
+        self.assertEqual(
+            it_urur.meaning_en,
+            "Critics may complain, yet steady work moves forward.",
+        )
+
+        gozden = cands[3]
+        self.assertEqual(gozden.literal_en, "")
+        self.assertEqual(gozden.meaning_en, "")
+
     def test_wikiquote_tr_scraper(self) -> None:
         wikitext = """
 == A ==
