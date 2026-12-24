@@ -247,6 +247,7 @@ struct DeyisStoreTests {
         defer { try? FileManager.default.removeItem(at: stateURL.deletingLastPathComponent()) }
 
         let saying = try #require(store.dailySaying)
+        let magic: [UInt8] = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]
         for style in PostcardStyle.allCases {
             let pngData = try #require(
                 PostcardRenderer.renderPNG(
@@ -257,9 +258,30 @@ struct DeyisStoreTests {
                 )
             )
             #expect(pngData.count > 1024)
-            // Verify standard 8-byte PNG signature: 89 50 4E 47 0D 0A 1A 0A
-            let magic: [UInt8] = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]
             #expect(Array(pngData.prefix(8)) == magic)
+        }
+    }
+
+    @Test("PostcardRenderer CoreGraphics fallback produces valid framed PNGs for all styles and modes")
+    func postcardRendererCoreGraphicsFallbackProducesValidPNG() throws {
+        let (store, stateURL, _) = try Self.makeStore()
+        defer { try? FileManager.default.removeItem(at: stateURL.deletingLastPathComponent()) }
+
+        let saying = try #require(store.dailySaying)
+        let magic: [UInt8] = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]
+        for style in PostcardStyle.allCases {
+            for mode in LanguageDisplayMode.allCases {
+                let pngData = try #require(
+                    PostcardRenderer.renderCoreGraphicsPNG(
+                        saying: saying,
+                        style: style,
+                        languageMode: mode,
+                        scale: 1.0
+                    )
+                )
+                #expect(pngData.count > 1024)
+                #expect(Array(pngData.prefix(8)) == magic)
+            }
         }
     }
 }
