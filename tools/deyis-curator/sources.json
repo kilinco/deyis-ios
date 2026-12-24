@@ -1,0 +1,95 @@
+{
+  "catalog_version": 1,
+  "description": "Curated catalog of verified online websites, APIs, and historical PDF archives for classical Turkish sayings (Atasozleri & Deyimler).",
+  "sources": [
+    {
+      "id": "wikiquote-en",
+      "name": "Wikiquote (English) — Turkish proverbs",
+      "kind": "api",
+      "content_type": "bilingual_proverbs",
+      "url": "https://en.wikiquote.org/wiki/Turkish_proverbs",
+      "api_endpoint": "https://en.wikiquote.org/w/api.php?action=parse&page=Turkish_proverbs&prop=wikitext&format=json",
+      "license": "CC BY-SA 4.0",
+      "languages": ["tr", "en"],
+      "usage_hint": "deyis-curator scrape --source wikiquote-en --limit 50 --out candidates.json"
+    },
+    {
+      "id": "wikiquote-tr",
+      "name": "Vikisoz (Turkish Wikiquote) — Atasozleri",
+      "kind": "api",
+      "content_type": "turkish_proverbs",
+      "url": "https://tr.wikiquote.org/wiki/Atas%C3%B6zleri",
+      "api_endpoint": "https://tr.wikiquote.org/w/api.php?action=parse&page=Atas%C3%B6zleri&prop=wikitext&format=json",
+      "license": "CC BY-SA 4.0",
+      "languages": ["tr"],
+      "usage_hint": "deyis-curator scrape --source wikiquote-tr --limit 50 --out candidates.json"
+    },
+    {
+      "id": "wiktionary-tr",
+      "name": "Vikisozluk (Turkish Wiktionary) — Turkce atasozleri & deyimler",
+      "kind": "api",
+      "content_type": "proverbs_and_idioms",
+      "url": "https://tr.wiktionary.org/wiki/Kategori:T%C3%BCrk%C3%A7e_atas%C3%B6zleri",
+      "secondary_url": "https://tr.wiktionary.org/wiki/Kategori:T%C3%BCrk%C3%A7e_deyimler",
+      "api_endpoint": "https://tr.wiktionary.org/w/api.php",
+      "categories": {
+        "atasozu": "Kategori:Türkçe atasözleri",
+        "deyim": "Kategori:Türkçe deyimler"
+      },
+      "license": "CC BY-SA 4.0",
+      "languages": ["tr"],
+      "usage_hint": "deyis-curator scrape --source wiktionary-tr --kind atasozu --limit 25 --out candidates.json"
+    },
+    {
+      "id": "tdk",
+      "name": "TDK Atasozleri ve Deyimler Sozlugu",
+      "kind": "api",
+      "content_type": "reference_dictionary",
+      "url": "https://sozluk.gov.tr/",
+      "api_endpoint": "https://sozluk.gov.tr/atasozu?ara={query}",
+      "license": "TDK Reference Lookup (verify redistribution rights before publishing verbatim definitions)",
+      "languages": ["tr"],
+      "usage_hint": "deyis-curator scrape --source tdk --query sabir --limit 20 --out candidates.json"
+    },
+    {
+      "id": "archive-org-turkish-proverbs-1880",
+      "name": "Internet Archive — Turkish Proverbs Translated into English (1880)",
+      "kind": "pdf_archive",
+      "content_type": "historical_bilingual_pdf",
+      "identifier": "turkishproverbs00unkngoog",
+      "year": 1880,
+      "url": "https://archive.org/details/turkishproverbs00unkngoog",
+      "api_endpoint": "https://archive.org/metadata/turkishproverbs00unkngoog",
+      "search_endpoint": "https://archive.org/advancedsearch.php",
+      "license": "Public Domain",
+      "languages": ["tr", "en"],
+      "usage_hint": "deyis-curator extract-pdf --input turkishproverbs00unkngoog --out candidates.json"
+    },
+    {
+      "id": "archive-org-darbi-meseller-1925",
+      "name": "Internet Archive — Turk Dilinde Darb-i Meseller (1925)",
+      "kind": "pdf_archive",
+      "content_type": "historical_turkish_pdf",
+      "identifier": "trkdilindedarbme0001il",
+      "year": 1925,
+      "url": "https://archive.org/details/trkdilindedarbme0001il",
+      "api_endpoint": "https://archive.org/metadata/trkdilindedarbme0001il",
+      "search_endpoint": "https://archive.org/advancedsearch.php",
+      "license": "Public Domain",
+      "languages": ["tr"],
+      "usage_hint": "deyis-curator extract-pdf --input trkdilindedarbme0001il --out candidates.json"
+    },
+    {
+      "id": "wikimedia-commons-pdfs",
+      "name": "Wikimedia Commons — Category:Turkish-language proverbs",
+      "kind": "pdf_archive",
+      "content_type": "historical_pdfs",
+      "url": "https://commons.wikimedia.org/wiki/Category:Turkish-language_proverbs",
+      "api_endpoint": "https://commons.wikimedia.org/w/api.php",
+      "category": "Category:Turkish-language_proverbs",
+      "license": "Public Domain / CC (check per-file metadata)",
+      "languages": ["tr", "en"],
+      "usage_hint": "deyis-curator discover-pdfs --query \"Turkish proverbs\" --limit 10"
+    }
+  ]
+}

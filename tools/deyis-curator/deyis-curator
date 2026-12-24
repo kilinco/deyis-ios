@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""Executable entrypoint wrapper for the Deyis Curator CLI."""
+
+import sys
+from pathlib import Path
+
+CURATOR_DIR = Path(__file__).resolve().parent
+if str(CURATOR_DIR) not in sys.path:
+    sys.path.insert(0, str(CURATOR_DIR))
+
+from cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main())
