@@ -1,0 +1,2962 @@
+{
+  "schema_version": 1,
+  "sayings": [
+    {
+      "id": 1,
+      "slug": "damlaya-damlaya-gol-olur",
+      "text_tr": "Damlaya damlaya göl olur.",
+      "literal_en": "Drop by drop, it becomes a lake.",
+      "meaning_tr": "Küçük ama düzenli birikimler ve sabırlı çabalar zamanla büyük bir sonuca dönüşür.",
+      "meaning_en": "Small, steady savings or patient efforts accumulate over time into something vast.",
+      "origin_tr": "Anadolu'nun kurak yaylalarında her su damlasının kıymetini bilen halkın doğa gözleminden doğmuştur.",
+      "origin_en": "Born from Anatolian rural life where every precious drop of water collects into a life-giving pool.",
+      "example_tr": "Her gün on sayfa okuyarak bir yılda koca bir kitaplık bitirdi; damlaya damlaya göl olur.",
+      "example_en": "By reading ten pages a day he finished a whole shelf in a year; drop by drop makes a lake.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "effort",
+        "fresh_start"
+      ],
+      "related_ids": [
+        2,
+        6,
+        65
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "sabir-aci-meyvesi-tatlidir",
+      "text_tr": "Sabır acıdır, meyvesi tatlıdır.",
+      "literal_en": "Patience is bitter, its fruit is sweet.",
+      "meaning_tr": "Zorluklara katlanmak o an güç gelse de sonunda insana güzel ve kalıcı bir kazanç getirir.",
+      "meaning_en": "Enduring hardship feels harsh in the moment, yet yields a deeply rewarding outcome.",
+      "origin_tr": "Bahçecilikte ham meyvenin bekledikçe olgunlaşıp tatlanmasına dayanan klasik bir benzetmedir.",
+      "origin_en": "Rooted in orchard imagery, where unripe bitter fruit sweetens only when left to mature.",
+      "example_tr": "Yıllarca hazırlandığı sınavı kazanınca sabrın meyvesinin ne kadar tatlı olduğunu gördü.",
+      "example_en": "When she passed the exam after years of study, she tasted how sweet the fruit of patience is.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "hardship",
+        "gratitude"
+      ],
+      "related_ids": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "sabreden-dervis-muradina-ermis",
+      "text_tr": "Sabreden derviş muradına ermiş.",
+      "literal_en": "The patient dervish attained his wish.",
+      "meaning_tr": "Telaşa kapılmadan sabırla bekleyen ve sebat eden kişi sonunda arzuladığı hedefe ulaşır.",
+      "meaning_en": "One who waits with calm perseverance eventually reaches their cherished goal.",
+      "origin_tr": "Tasavvuf kültüründe dervişlerin çile ve sabırla olgunluğa erişme geleneğini yansıtır.",
+      "origin_en": "Reflects the Anatolian Sufi tradition in which a dervish attains spiritual fulfillment through patient endurance.",
+      "example_tr": "Proje gecikince pes etmedi; sabreden derviş muradına ermiş, sonunda en iyi teklifi aldı.",
+      "example_en": "He didn't quit when the project stalled; the patient dervish reaches his wish, and he won the best offer.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "effort"
+      ],
+      "related_ids": [
+        2,
+        4,
+        10
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "sabrin-sonu-selamettir",
+      "text_tr": "Sabrın sonu selamettir.",
+      "literal_en": "The end of patience is safety and peace.",
+      "meaning_tr": "Sıkıntılı dönemlerde soğukkanlılığını koruyup sabreden kişi sonunda feraha ve esenliğe kavuşur.",
+      "meaning_en": "Holding steady through turbulent times ultimately leads to relief, safety, and peace.",
+      "origin_tr": "Osmanlı ve Anadolu sözlü kültüründe esenlik anlamına gelen 'selamet' kavramıyla pekişmiştir.",
+      "origin_en": "Shaped in Ottoman and Anatolian oral wisdom around 'selamet'—deliverance and serene well-being.",
+      "example_tr": "Bu yoğun ay da geçecek, üzülme; sabrın sonu selamettir.",
+      "example_en": "This exhausting month will pass too, don't worry; patience always ends in peace.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "hardship"
+      ],
+      "related_ids": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "acele-ise-seytan-karisir",
+      "text_tr": "Acele işe şeytan karışır.",
+      "literal_en": "The devil meddles in a rushed task.",
+      "meaning_tr": "Düşünmeden ve telaşla yapılan işlerde mutlaka hata, aksaklık veya pişmanlık çıkar.",
+      "meaning_en": "Hasty, careless work invites blunders, setbacks, and avoidable regret.",
+      "origin_tr": "Geleneksel ustalık kültüründe özenli çalışmayı öğütleyen en yaygın atasözlerindendir.",
+      "origin_en": "A staple of traditional Turkish craftsmanship warning against cutting corners in haste.",
+      "example_tr": "Sözleşmeyi hemen imzalama, bir gece düşün; acele işe şeytan karışır.",
+      "example_en": "Don't sign the contract immediately, sleep on it; haste invites trouble.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "caution"
+      ],
+      "related_ids": [
+        29,
+        69,
+        73
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "sabirla-koruk-helva-olur",
+      "text_tr": "Sabırla koruk helva olur, dut yaprağı atlas.",
+      "literal_en": "With patience, sour unripe grapes become halva, and mulberry leaves become satin.",
+      "meaning_tr": "Zaman ve sabır verildiğinde en ham veya sıradan şeyler bile değerli bir hale dönüşebilir.",
+      "meaning_en": "Given time and patience, even the roughest beginnings transform into something refined and precious.",
+      "origin_tr": "Bursa ipekçiliğindeki dut yaprağından ipek kumaşa ve koruktan tatlıya uzanan dönüşümü anlatır.",
+      "origin_en": "Evokes Bursa's silk weaving—mulberry leaves feeding silkworms for satin—and sour grapes turning sweet.",
+      "example_tr": "Çıraklığı küçümseme, sabırla koruk helva olur, dut yaprağı atlas.",
+      "example_en": "Don't look down on apprenticeship; with patience sour grapes become halva and mulberry leaves satin.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "fresh_start",
+        "effort"
+      ],
+      "related_ids": [
+        1,
+        2,
+        12
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "her-yokusun-bir-inisi-vardir",
+      "text_tr": "Her yokuşun bir inişi vardır.",
+      "literal_en": "Every uphill climb has a downhill slope.",
+      "meaning_tr": "Her zorluğun ardından bir kolaylık gelir; hiçbir sıkıntı sonsuza dek sürmez.",
+      "meaning_en": "Every difficult climb is followed by an easier stretch; no hardship lasts forever.",
+      "origin_tr": "Anadolu'nun dağlık yollarını aşan yolcuların deneyiminden doğmuş teselli verici bir sözdür.",
+      "origin_en": "Sprung from travelers crossing Anatolia's mountain passes, offering comfort during steep climbs.",
+      "example_tr": "İlk yıl çok yorulduk ama her yokuşun bir inişi vardır, şimdi işler rayına oturdu.",
+      "example_en": "The first year exhausted us, but every uphill has a downhill, and now things run smoothly.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "hardship"
+      ],
+      "related_ids": [
+        4,
+        11,
+        84
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "dag-daga-kavusmaz-insan-insana-kavusur",
+      "text_tr": "Dağ dağa kavuşmaz, insan insana kavuşur.",
+      "literal_en": "Mountain does not meet mountain, but person meets person.",
+      "meaning_tr": "Mesafeler ne kadar uzak olursa olsun insanlar bir gün mutlaka yeniden karşılaşır; gönül kırmamalıdır.",
+      "meaning_en": "No matter how far apart people drift, their paths can cross again—so part with grace.",
+      "origin_tr": "Kervan yolları ve gurbet kültürünün ayrılık ile kavuşma umudunu birleştiren kadim sözüdür.",
+      "origin_en": "Rooted in caravan routes and long separations, blending hope of reunion with social grace.",
+      "example_tr": "Yıllar sonra eski dostumla başka bir şehirde karşılaştık; dağ dağa kavuşmaz, insan insana kavuşur.",
+      "example_en": "Years later I ran into my old friend in another city; mountains never meet, but people do.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        36,
+        97,
+        105
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "su-akar-yolunu-bulur",
+      "text_tr": "Su akar yolunu bulur.",
+      "literal_en": "Water flows and finds its own course.",
+      "meaning_tr": "Olaylar engellense bile doğal akışı içinde er geç olması gereken dengeye ulaşır.",
+      "meaning_en": "Even when obstructed, life naturally finds its course and settles into balance.",
+      "origin_tr": "Akarsuların kayaları aşındırarak kendine yatak açmasını anlatan sade bir doğa atasözüdür.",
+      "origin_en": "Drawn from observing streams carving their path through stone without force or panic.",
+      "example_tr": "Fazla kaygılanma, elinden geleni yaptın; su akar yolunu bulur.",
+      "example_en": "Don't overthink it, you did your part; water flows and finds its way.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "fresh_start"
+      ],
+      "related_ids": [
+        4,
+        84,
+        117
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "tekkeyi-bekleyen-corbayi-icer",
+      "text_tr": "Tekkeyi bekleyen çorbayı içer.",
+      "literal_en": "The one who stays waiting at the lodge drinks the soup.",
+      "meaning_tr": "Bir yerde veya bir işte sabırla sebat eden kişi sonunda emeğinin karşılığını alır.",
+      "meaning_en": "Those who stay loyal and steadfast at their post eventually share in the reward.",
+      "origin_tr": "Osmanlı tekkelerinde sabırla hizmet edip bekleyenlere ikram edilen sıcak çorbadan gelir.",
+      "origin_en": "Originates from Ottoman dervish lodges where hot soup was served to those who stayed and served patiently.",
+      "example_tr": "Herkes ayrıldı ama o atölyede kaldı; tekkeyi bekleyen çorbayı içer, şimdi başusta oldu.",
+      "example_en": "Everyone else left, yet he stayed at the workshop; the patient keeper gets the soup—now he leads it.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "effort"
+      ],
+      "related_ids": [
+        3,
+        50,
+        58
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "her-gecenin-bir-sabahi-vardir",
+      "text_tr": "Her gecenin bir sabahı vardır.",
+      "literal_en": "Every night has a morning.",
+      "meaning_tr": "En karanlık ve umutsuz dönemlerin ardından mutlaka ışık ve aydınlık bir gün doğar.",
+      "meaning_en": "Even the darkest, most hopeless stretch is followed by dawn and new light.",
+      "origin_tr": "Gece ile gündüzün şaşmaz döngüsünü umut ve direnç simgesine çeviren halk sözüdür.",
+      "origin_en": "Turns the unfailing rhythm of night and dawn into a timeless emblem of hope and resilience.",
+      "example_tr": "Zor günler yaşıyoruz ama umudunu kaybetme; her gecenin bir sabahı vardır.",
+      "example_en": "We are going through tough days, yet keep hope alive; every night has a morning.",
+      "theme": "sabir",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "hardship",
+        "fresh_start"
+      ],
+      "related_ids": [
+        7,
+        84,
+        115
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "igne-ile-kuyu-kazmak",
+      "text_tr": "İğne ile kuyu kazmak",
+      "literal_en": "To dig a well with a needle",
+      "meaning_tr": "Yetersiz araçlarla ama büyük bir sabır ve inatla çok uzun, zahmetli bir işi başarmaya çalışmak.",
+      "meaning_en": "To tackle an immense, painstaking task with tiny tools and extraordinary patience.",
+      "origin_tr": "Anadolu'da su kuyusu açmanın zorluğunu küçücük bir dikiş iğnesiyle karşılaştıran çarpıcı bir imgedir.",
+      "origin_en": "Contrasts the monumental labor of digging an Anatolian well with the fragility of a sewing needle.",
+      "example_tr": "Eski arşiv belgelerini tek tek çözmek adeta iğne ile kuyu kazmak gibiydi.",
+      "example_en": "Deciphering the old archive manuscripts one by one was like digging a well with a needle.",
+      "theme": "sabir",
+      "kind": "deyim",
+      "moods": [
+        "patience",
+        "effort",
+        "hardship"
+      ],
+      "related_ids": [
+        1,
+        6,
+        62
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "disini-sikmak",
+      "text_tr": "Dişini sıkmak",
+      "literal_en": "To clench one's teeth",
+      "meaning_tr": "Sıkıntıya, yokluğa veya zorluğa şikâyet etmeden sabırla katlanmak.",
+      "meaning_en": "To grit one's teeth and endure hardship or scarcity without giving in.",
+      "origin_tr": "İnsanın acı ve zorlanma anındaki doğal bedensel tepkisinden günlük dile yerleşmiştir.",
+      "origin_en": "Comes from the universal physical reflex of clenching one's jaw while enduring pain or strain.",
+      "example_tr": "Biraz daha dişini sık, okul bitince her şey çok daha kolay olacak.",
+      "example_en": "Hang in there a little longer; once graduation arrives, everything will get much easier.",
+      "theme": "sabir",
+      "kind": "deyim",
+      "moods": [
+        "patience",
+        "hardship"
+      ],
+      "related_ids": [
+        15,
+        16,
+        61
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "sabir-tasi-catlamak",
+      "text_tr": "Sabır taşı çatlamak",
+      "literal_en": "For the patience stone to crack",
+      "meaning_tr": "Uzun süre katlandıktan sonra artık dayanma gücünün sonuna gelmek ve tepki göstermek.",
+      "meaning_en": "To reach the absolute breaking point after enduring far too much for far too long.",
+      "origin_tr": "Türk masallarında kahramanın dertlerini anlattığı ve sonunda dayanamayıp çatlayan 'sabır taşı' motifinden gelir.",
+      "origin_en": "Derives from Turkish folktales about a magical stone that listens to a hero's sorrows until it splits apart.",
+      "example_tr": "Aylarca sessiz kaldı ama son haksızlıkta artık sabır taşı çatladı.",
+      "example_en": "He stayed quiet for months, but after that last injustice his patience stone finally cracked.",
+      "theme": "sabir",
+      "kind": "deyim",
+      "moods": [
+        "patience",
+        "hardship"
+      ],
+      "related_ids": [
+        13,
+        15,
+        107
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "bagrina-tas-basmak",
+      "text_tr": "Bağrına taş basmak",
+      "literal_en": "To press a stone against one's chest",
+      "meaning_tr": "Derin bir acıyı veya özlemi içine gömüp metanetle katlanmaya çalışmak.",
+      "meaning_en": "To swallow deep grief or longing and bear it with quiet fortitude.",
+      "origin_tr": "Eski halk geleneğinde acıyı ve yürek yangınını bastırmak için göğse serin taş koyma imgesinden doğmuştur.",
+      "origin_en": "Draws on the poetic folk image of pressing a cool stone to one's heart to quiet burning sorrow.",
+      "example_tr": "Oğlunu uzaklara uğurlarken bağrına taş bastı, gözyaşını belli etmedi.",
+      "example_en": "Sending her son far away, she pressed a stone to her heart and hid her tears.",
+      "theme": "sabir",
+      "kind": "deyim",
+      "moods": [
+        "patience",
+        "hardship"
+      ],
+      "related_ids": [
+        13,
+        16,
+        101
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "sineye-cekmek",
+      "text_tr": "Sineye çekmek",
+      "literal_en": "To draw into one's chest",
+      "meaning_tr": "İstenmeyen bir durumu veya kırgınlığı büyütmeden, sabırla kabullenip içine atmak.",
+      "meaning_en": "To quietly absorb a disappointment or slight rather than escalating conflict.",
+      "origin_tr": "Farsça kökenli 'sine' (göğüs, gönül) sözcüğüyle Türkçede zarif bir tahammül deyimi olmuştur.",
+      "origin_en": "Built around 'sine' (bosom/heart), expressing graceful restraint when accepting an unwelcome blow.",
+      "example_tr": "Ekip huzuru bozulmasın diye o haksız eleştiriyi sineye çekti.",
+      "example_en": "To keep harmony on the team, she quietly swallowed the unfair criticism.",
+      "theme": "sabir",
+      "kind": "deyim",
+      "moods": [
+        "patience",
+        "hardship"
+      ],
+      "related_ids": [
+        13,
+        15,
+        103
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "agac-yasken-egilir",
+      "text_tr": "Ağaç yaşken eğilir.",
+      "literal_en": "A tree bends while it is young and green.",
+      "meaning_tr": "İnsanlara güzel alışkanlıklar ve eğitim en kolay çocukluk ve gençlik yıllarında kazandırılır.",
+      "meaning_en": "Good habits, character, and skills are shaped most easily in youth while one is still flexible.",
+      "origin_tr": "Taze fidanların kolayca yönlendirilip yaşlı gövdelerin kırılmasını gözlemleyen Anadolu bilgeliğidir.",
+      "origin_en": "Comes from orchard craft: a green sapling bends gently, whereas a hardened trunk snaps.",
+      "example_tr": "Kitap okuma sevgisini küçük yaşta vermek gerekir; ağaç yaşken eğilir.",
+      "example_en": "A love of reading should be nurtured early; a tree bends while it is young.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "fresh_start"
+      ],
+      "related_ids": [
+        22,
+        26,
+        28
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "akil-akildan-ustundur",
+      "text_tr": "Akıl akıldan üstündür.",
+      "literal_en": "One mind surpasses another mind.",
+      "meaning_tr": "Bir kişinin göremediği çözümü başka biri bulabilir; başkalarının görüşüne değer vermek bilgeliktir.",
+      "meaning_en": "Another mind may spot what yours missed; humility and consultation sharpen judgment.",
+      "origin_tr": "Ortak aklı ve istişare kültürünü öne çıkaran klasik Türk atasözlerindendir.",
+      "origin_en": "Celebrates collective wisdom and the tradition of seeking counsel before major decisions.",
+      "example_tr": "Tasarımı ekiple paylaşınca harika bir fikir çıktı; akıl akıldan üstündür.",
+      "example_en": "Sharing the draft with the team sparked a brilliant fix; one mind always betters another.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "friendship"
+      ],
+      "related_ids": [
+        19,
+        34,
+        22
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "bin-bilsen-de-bir-bilene-danis",
+      "text_tr": "Bin bilsen de bir bilene danış.",
+      "literal_en": "Even if you know a thousand things, consult one who knows.",
+      "meaning_tr": "İnsan ne kadar bilgili olursa olsun önemli kararlarda deneyimli kimselerin fikrini almalıdır.",
+      "meaning_en": "No matter how knowledgeable you are, seek advice from an experienced hand before deciding.",
+      "origin_tr": "Usta-çırak ve meşveret geleneğinin kibre karşı öğütlediği bir tevazu kuralıdır.",
+      "origin_en": "Reflects guild mentorship and advisory traditions that guard against solitary overconfidence.",
+      "example_tr": "Yatırım yapmadan önce ustasına sordu; bin bilsen de bir bilene danış demişler.",
+      "example_en": "Before investing, he asked his mentor; even if you know a thousand things, ask an expert.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "caution"
+      ],
+      "related_ids": [
+        18,
+        23,
+        29
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "soz-gumusse-sukut-altindir",
+      "text_tr": "Söz gümüşse sükût altındır.",
+      "literal_en": "If speech is silver, silence is gold.",
+      "meaning_tr": "Yerinde konuşmak değerlidir ama gereksiz sözden kaçınıp susabilmek çok daha kıymetlidir.",
+      "meaning_en": "Timely words are valuable, yet knowing when to remain silent is worth even more.",
+      "origin_tr": "Doğu ve Anadolu hikmet geleneğinde ölçülü konuşma adabını iki değerli madenle simgeler.",
+      "origin_en": "Uses silver and gold from Eastern wisdom traditions to elevate thoughtful restraint above chatter.",
+      "example_tr": "Tartışma hararetlenince susmayı seçti; söz gümüşse sükût altındır.",
+      "example_en": "When the argument grew heated he chose quiet poise; speech is silver, silence is gold.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "patience",
+        "caution"
+      ],
+      "related_ids": [
+        23,
+        25,
+        78
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "tatli-dil-yilani-deliginden-cikarir",
+      "text_tr": "Tatlı dil yılanı deliğinden çıkarır.",
+      "literal_en": "A sweet tongue coaxes a snake out of its hole.",
+      "meaning_tr": "Nazik, güler yüzlü ve yumuşak sözler en inatçı ya da öfkeli kimseleri bile ikna eder.",
+      "meaning_en": "Kind, gentle speech disarms even the most stubborn or hostile person.",
+      "origin_tr": "Halk anlatılarında en tehlikeli canlı sayılan yılanı bile yumuşatan güzel sözün gücünü vurgular.",
+      "origin_en": "Evokes the power of gracious words capable of soothing even the most guarded creature.",
+      "example_tr": "Sertleşmek yerine kibar konuştu ve sorunu çözdü; tatlı dil yılanı deliğinden çıkarır.",
+      "example_en": "Instead of snapping, she spoke gently and solved it; a sweet tongue charms the snake from its lair.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "friendship"
+      ],
+      "related_ids": [
+        30,
+        102,
+        111
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "akil-yasta-degil-bastadir",
+      "text_tr": "Akıl yaşta değil baştadır.",
+      "literal_en": "Wisdom is not in age, it is in the head.",
+      "meaning_tr": "Olgunluk ve sağduyu yalnızca yılların geçmesiyle değil, düşünme ve muhakeme gücüyle ölçülür.",
+      "meaning_en": "Sound judgment comes from clarity of mind, not merely from the number of years lived.",
+      "origin_tr": "Genç yaşta isabetli karar veren kimselerin hakkını teslim eden eşitlikçi bir Anadolu sözüdür.",
+      "origin_en": "An egalitarian Anatolian saying recognizing insight regardless of a speaker's youth.",
+      "example_tr": "Toplantıdaki en genç mühendis düğümü çözdü; gerçekten akıl yaşta değil baştadır.",
+      "example_en": "The youngest engineer in the room cracked the problem; wisdom lives in the mind, not the years.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "fresh_start"
+      ],
+      "related_ids": [
+        17,
+        18,
+        24
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "iki-dinle-bir-soyle",
+      "text_tr": "İki dinle, bir söyle.",
+      "literal_en": "Listen twice, speak once.",
+      "meaning_tr": "Karşındakini dikkatle anlayıp tartmadan konuşmamak, çok dinleyip özlü söz etmek gerekir.",
+      "meaning_en": "Listen carefully and weigh others' words twice as much as you speak.",
+      "origin_tr": "İnsanın iki kulağı ve bir ağzı olmasına dayanan evrensel bir edep ve hikmet öğüdüdür.",
+      "origin_en": "Echoes the classic observation that humans were given two ears and one mouth for a reason.",
+      "example_tr": "Yeni bir ortama girdiğinde hemen yargılama; iki dinle, bir söyle.",
+      "example_en": "When entering a new room, don't rush to judge; listen twice and speak once.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "patience"
+      ],
+      "related_ids": [
+        20,
+        19,
+        25
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "cok-okuyan-degil-cok-gezen-bilir",
+      "text_tr": "Çok okuyan değil, çok gezen bilir.",
+      "literal_en": "Not the one who reads much, but the one who travels much knows.",
+      "meaning_tr": "Kitap bilgisi kıymetlidir ancak dünyayı yerinde görüp yaşayarak edinilen görgü daha derin bir kavrayış sağlar.",
+      "meaning_en": "Book learning matters, yet firsthand travel and lived experience yield a deeper grasp of the world.",
+      "origin_tr": "Evliya Çelebi gibi seyyahların ve Anadolu kervan geleneğinin deneyime verdiği değeri yansıtır.",
+      "origin_en": "Mirrors the Ottoman traveler tradition—like Evliya Çelebi—prizing lived observation alongside study.",
+      "example_tr": "Haritadan bakmak başka, o sokakları yürümek bambaşka; çok okuyan değil, çok gezen bilir.",
+      "example_en": "Reading a map is one thing, walking those streets another; the seasoned traveler truly knows.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "fresh_start"
+      ],
+      "related_ids": [
+        22,
+        32,
+        89
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "dilin-kemigi-yok",
+      "text_tr": "Dilin kemiği yok.",
+      "literal_en": "The tongue has no bone.",
+      "meaning_tr": "İnsan diline hâkim olmazsa kolayca kırıcı, tutarsız veya sonradan pişman olacağı sözler söyleyebilir.",
+      "meaning_en": "Because the tongue turns effortlessly, careless speakers can wound or contradict themselves in an instant.",
+      "origin_tr": "Dilin kemiksiz yapısı üzerinden sözün kolayca her yöne çevrilebileceğini anlatan veciz bir uyarıdır.",
+      "origin_en": "A vivid anatomical metaphor warning how easily unguarded speech twists and causes harm.",
+      "example_tr": "Öfkeyle ağzından çıkana dikkat et; dilin kemiği yok, söz geri alınmaz.",
+      "example_en": "Watch what slips out in anger; the tongue has no bone, and words cannot be taken back.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "caution"
+      ],
+      "related_ids": [
+        20,
+        102,
+        78
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "ne-ekersen-onu-bicersin",
+      "text_tr": "Ne ekersen onu biçersin.",
+      "literal_en": "Whatever you sow, you shall reap.",
+      "meaning_tr": "İnsan hayatta nasıl davranır ve neye emek verirse karşılığında aynı nitelikte sonuçlar elde eder.",
+      "meaning_en": "Your actions and choices inevitably return to you in kind.",
+      "origin_tr": "Tarım toplumlarında buğday ekenin buğday, diken ekenin diken bulması gerçeğinden doğmuştur.",
+      "origin_en": "Drawn from farming: sow wheat and harvest bread, sow neglect and reap thorns.",
+      "example_tr": "Herkese dürüst davrandığı için zor günde yanında onlarca insan vardı; ne ekersen onu biçersin.",
+      "example_en": "Because he treated everyone fairly, dozens stood by him in hardship; you reap what you sow.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "effort"
+      ],
+      "related_ids": [
+        17,
+        51,
+        113
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "ayinesi-istir-kisinin-lafa-bakilmaz",
+      "text_tr": "Ayinesi iştir kişinin, lafa bakılmaz.",
+      "literal_en": "A person's mirror is their deeds; mere words are not looked at.",
+      "meaning_tr": "Bir kimsenin gerçek değeri ve yetkinliği iddialı sözlerinden değil, ortaya koyduğu eserlerden anlaşılır.",
+      "meaning_en": "Judge a person by the mirror of their completed work, never by hollow boasts.",
+      "origin_tr": "19. yüzyıl şairi Ziya Paşa'nın Terkib-i Bend adlı eserinden halk diline atasözü olarak yerleşmiştir.",
+      "origin_en": "Coined by 19th-century Ottoman poet Ziya Pasha in his Terkib-i Bend and embraced as a proverb.",
+      "example_tr": "Büyük vaatler yerine bitirdiği projelere bakalım; ayinesi iştir kişinin, lafa bakılmaz.",
+      "example_en": "Let's look at what he actually built rather than grand promises; deeds are a person's true mirror.",
+      "theme": "bilgelik",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "effort"
+      ],
+      "related_ids": [
+        31,
+        49,
+        57
+      ]
+    },
+    {
+      "id": 28,
+      "slug": "kulagina-kupe-olmak",
+      "text_tr": "Kulağına küpe olmak",
+      "literal_en": "To become an earring on one's ear",
+      "meaning_tr": "Yaşanan bir dersin veya alınan öğüdün asla unutulmayacak biçimde akılda yer etmesi.",
+      "meaning_en": "For a hard-won lesson or piece of advice to stay permanently remembered.",
+      "origin_tr": "Eski dönemlerde mühim sözlerin sürekli hatırlanması için kulağa takılan küpeye benzetilmesinden gelir.",
+      "origin_en": "Likens an unforgettable lesson to an earring worn daily so it is never lost from mind.",
+      "example_tr": "Bu hatadan çıkardığım ders ömür boyu kulağıma küpe oldu.",
+      "example_en": "The lesson I learned from that mistake became an earring on my ear for life.",
+      "theme": "bilgelik",
+      "kind": "deyim",
+      "moods": [
+        "wise_words",
+        "caution"
+      ],
+      "related_ids": [
+        17,
+        67,
+        32
+      ]
+    },
+    {
+      "id": 29,
+      "slug": "ince-eleyip-sik-dokumak",
+      "text_tr": "İnce eleyip sık dokumak",
+      "literal_en": "To sift finely and weave tightly",
+      "meaning_tr": "Bir işi veya kararı en küçük ayrıntısına kadar titizlikle inceleyip özenle yürütmek.",
+      "meaning_en": "To examine every tiny detail with extreme precision before deciding or crafting.",
+      "origin_tr": "Anadolu'nun un eleme ve kilim dokuma zanaatlarındaki titiz el işçiliğinden dile geçmiştir.",
+      "origin_en": "Combines two Anatolian crafts—sifting fine flour and weaving tight kilims—to describe rigor.",
+      "example_tr": "Mimar projeyi ince eleyip sık dokuduğu için hiçbir aksaklık çıkmadı.",
+      "example_en": "Because the architect sifted finely and wove tightly, the build went off without a hitch.",
+      "theme": "bilgelik",
+      "kind": "deyim",
+      "moods": [
+        "wise_words",
+        "caution",
+        "effort"
+      ],
+      "related_ids": [
+        5,
+        19,
+        76
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "agzindan-bal-akmak",
+      "text_tr": "Ağzından bal akmak",
+      "literal_en": "Honey dripping from one's mouth",
+      "meaning_tr": "Çok tatlı, incelikli, gönül okşayıcı ve dinleyeni mest eden bir üslupla konuşmak.",
+      "meaning_en": "To speak with such warmth, eloquence, and sweetness that listeners are delighted.",
+      "origin_tr": "Anadolu'da bereket ve tatlılığın simgesi olan balın güzel hitabetle özdeşleştirilmesinden doğmuştur.",
+      "origin_en": "Pairs Anatolia's prized honey with graceful speech to describe irresistible eloquence.",
+      "example_tr": "Dedem masal anlatırken ağzından bal akardı, hepimiz hayranlıkla dinlerdik.",
+      "example_en": "When my grandfather told stories, honey dripped from his lips and we listened spellbound.",
+      "theme": "bilgelik",
+      "kind": "deyim",
+      "moods": [
+        "wise_words",
+        "gratitude"
+      ],
+      "related_ids": [
+        21,
+        100,
+        111
+      ]
+    },
+    {
+      "id": 31,
+      "slug": "sozunun-eri-olmak",
+      "text_tr": "Sözünün eri olmak",
+      "literal_en": "To be a person of one's word",
+      "meaning_tr": "Verdiği sözü ne pahasına olursa olsun tutmak, güvenilir ve dürüst davranmak.",
+      "meaning_en": "To honor every promise made and prove completely trustworthy.",
+      "origin_tr": "Ahilik ve yiğitlik geleneğinde 'er' olmanın ilk şartının sözünde durmak sayılmasından gelir.",
+      "origin_en": "Stemming from the Ahi guild ethic, where true nobility meant standing firmly behind one's word.",
+      "example_tr": "Zor durumda kalsa bile borcunu gününde ödedi; gerçekten sözünün eri bir insan.",
+      "example_en": "Even under strain he repaid his debt on the exact day; he is truly a person of his word.",
+      "theme": "bilgelik",
+      "kind": "deyim",
+      "moods": [
+        "wise_words",
+        "friendship"
+      ],
+      "related_ids": [
+        27,
+        33,
+        37
+      ]
+    },
+    {
+      "id": 32,
+      "slug": "gozunu-acmak",
+      "text_tr": "Gözünü açmak",
+      "literal_en": "To open one's eyes",
+      "meaning_tr": "Gerçekleri fark edip uyanık hale gelmek; aldanmamak için göz ve akıl açıklığı kazanmak.",
+      "meaning_en": "To wake up to reality, sharpen one's awareness, and avoid being misled.",
+      "origin_tr": "Görmeyi kavrayış ve bilgelikle eş tutan Türkçedeki en temel göz deyimlerindendir.",
+      "origin_en": "Part of Turkish's rich family of eye idioms equating clear sight with worldly awareness.",
+      "example_tr": "Büyük şehre taşınınca hayat tecrübesi kazandı ve gözünü açtı.",
+      "example_en": "Moving to the big city gave her real-world experience and opened her eyes.",
+      "theme": "bilgelik",
+      "kind": "deyim",
+      "moods": [
+        "wise_words",
+        "caution",
+        "fresh_start"
+      ],
+      "related_ids": [
+        24,
+        28,
+        79
+      ]
+    },
+    {
+      "id": 33,
+      "slug": "dost-kara-gunde-belli-olur",
+      "text_tr": "Dost kara günde belli olur.",
+      "literal_en": "A friend is revealed on a dark day.",
+      "meaning_tr": "Gerçek dostluk bollukta değil, kara gün ve zor zamanlarda yanımızda duranlarla anlaşılır.",
+      "meaning_en": "True friendship is proven not in easy times, but by the friend who stands beside you in hardship.",
+      "origin_tr": "Anadolu'da dert ve sıkıntı günlerini ifade eden 'kara gün' deyimiyle yoğrulmuş en meşhur dostluk atasözüdür.",
+      "origin_en": "Built around 'kara gün' (dark day), Turkey's classic expression for times of trial and loss.",
+      "example_tr": "Hastalandığımda ilk kapımı çalan o oldu; dost kara günde belli olur.",
+      "example_en": "When I fell ill, she was the first at my door; a true friend is known on a dark day.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "hardship",
+        "gratitude"
+      ],
+      "related_ids": [
+        36,
+        37,
+        45
+      ]
+    },
+    {
+      "id": 34,
+      "slug": "bir-elin-nesi-var-iki-elin-sesi-var",
+      "text_tr": "Bir elin nesi var, iki elin sesi var.",
+      "literal_en": "What does one hand have? Two hands have a sound.",
+      "meaning_tr": "Tek başına yapılamayan zor işler iş birliği ve dayanışmayla kolayca başarılır.",
+      "meaning_en": "What a single person cannot accomplish alone becomes effortless when people join hands.",
+      "origin_tr": "Alkışın ancak iki elin birleşmesiyle ses vermesi imgesinden doğan imece atasözüdür.",
+      "origin_en": "Uses the crisp image of clapping—requiring two hands—to celebrate Anatolian collective labor (imece).",
+      "example_tr": "Mahallece toplanıp bahçeyi bir günde düzenledik; bir elin nesi var, iki elin sesi var.",
+      "example_en": "The neighborhood pitched in and fixed the garden in a day; two hands make a sound.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "effort"
+      ],
+      "related_ids": [
+        38,
+        42,
+        46
+      ]
+    },
+    {
+      "id": 35,
+      "slug": "komsu-komsunun-kulune-muhtactir",
+      "text_tr": "Komşu komşunun külüne muhtaçtır.",
+      "literal_en": "A neighbor needs even a neighbor's ashes.",
+      "meaning_tr": "İnsanlar günlük hayatta en küçük şeylerde bile birbirlerinin yardımına ve yakınlığına gereksinim duyar.",
+      "meaning_en": "Neighbors rely on one another for even the smallest everyday needs, so goodwill matters.",
+      "origin_tr": "Eski Anadolu evlerinde külün çamaşır yıkamadan köz taşımaya kadar kullanıldığı komşuluk hayatından gelir.",
+      "origin_en": "Recalls traditional Anatolian homes where hearth ashes were shared for laundry lye and live embers.",
+      "example_tr": "Apartmanda herkesle selamlaşır, yardım eder; komşu komşunun külüne muhtaçtır.",
+      "example_en": "She greets and helps everyone in the building; a neighbor needs even a neighbor's ashes.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        39,
+        34,
+        42
+      ]
+    },
+    {
+      "id": 36,
+      "slug": "bir-fincan-kahvenin-kirk-yil-hatiri-vardir",
+      "text_tr": "Bir fincan kahvenin kırk yıl hatırı vardır.",
+      "literal_en": "A single cup of coffee has forty years of remembrance.",
+      "meaning_tr": "Gönülden yapılan küçük bir ikram veya iyilik yıllar geçse de unutulmaz, vefa bağı kurar.",
+      "meaning_en": "Even a modest gesture of hospitality creates a lasting bond of loyalty and gratitude.",
+      "origin_tr": "Osmanlı kahve kültürünün misafirperverliği ve 'kırk' sayısının çokluğu simgelemesiyle ölümsüzleşmiştir.",
+      "origin_en": "Immortalized by Ottoman coffee hospitality, with 'forty' symbolizing enduring, lifelong gratitude.",
+      "example_tr": "Yıllar önce bana yol göstermişti, hâlâ minnettarım; bir fincan kahvenin kırk yıl hatırı vardır.",
+      "example_en": "He guided me years ago and I still owe him; a single cup of coffee is remembered for forty years.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        33,
+        41,
+        100
+      ]
+    },
+    {
+      "id": 37,
+      "slug": "dost-aci-soyler",
+      "text_tr": "Dost acı söyler.",
+      "literal_en": "A true friend speaks bitter truths.",
+      "meaning_tr": "Gerçek dost seni üzmek için değil, iyiliğin için hoşuna gitmese de doğruyu açıkça söyler.",
+      "meaning_en": "A genuine friend tells you uncomfortable truths for your own good rather than flattering you.",
+      "origin_tr": "Sahte övgü ile samimi uyarı arasındaki farkı yalın biçimde çizen kadim Türk atasözüdür.",
+      "origin_en": "Draws a sharp line between hollow flattery and honest counsel offered out of care.",
+      "example_tr": "Hatalarımı yüzüme söylediği için kırılmadım; dost acı söyler.",
+      "example_en": "I wasn't offended when she pointed out my mistakes; a true friend tells the hard truth.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "wise_words"
+      ],
+      "related_ids": [
+        33,
+        31,
+        40
+      ]
+    },
+    {
+      "id": 38,
+      "slug": "yalniz-tas-duvar-olmaz",
+      "text_tr": "Yalnız taş duvar olmaz.",
+      "literal_en": "A single stone does not make a wall.",
+      "meaning_tr": "İnsan tek başına büyük ve kalıcı bir yapı kuramaz; dayanışma ve birliktelik şarttır.",
+      "meaning_en": "No one builds something lasting in isolation; strength requires standing together.",
+      "origin_tr": "Anadolu'nun taş duvar ustalığında her taşın yanındakiyle kenetlenerek ayakta durmasından doğmuştur.",
+      "origin_en": "Inspired by Anatolian dry-stone masonry, where every stone holds only by locking with its neighbors.",
+      "example_tr": "Bu girişimi tek başına sırtlayamazsın, ekip kur; yalnız taş duvar olmaz.",
+      "example_en": "You can't carry this venture alone, build a team; a lone stone makes no wall.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "effort"
+      ],
+      "related_ids": [
+        34,
+        46,
+        48
+      ]
+    },
+    {
+      "id": 39,
+      "slug": "ev-alma-komsu-al",
+      "text_tr": "Ev alma, komşu al.",
+      "literal_en": "Do not buy a house; buy a neighbor.",
+      "meaning_tr": "Bir evin huzurunu duvarları değil, çevredeki iyi, güvenilir ve sıcak insanlar belirler.",
+      "meaning_en": "A home's peace depends far more on kind, trustworthy neighbors than on brick and mortar.",
+      "origin_tr": "Mahalle kültürünün dayanışmaya ve güvene verdiği önceliği özetleyen geleneksel bir öğüttür.",
+      "origin_en": "Captures the Turkish 'mahalle' ethos that good community matters more than real estate.",
+      "example_tr": "Ev küçük ama sokağımız çok sıcakkanlı; boşuna ev alma komşu al dememişler.",
+      "example_en": "The flat is small, yet our street is so warm; they rightly say buy the neighbor, not the house.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "caution"
+      ],
+      "related_ids": [
+        35,
+        40,
+        36
+      ]
+    },
+    {
+      "id": 40,
+      "slug": "bana-arkadasini-soyle-sana-kim-oldugunu-soyleyeyim",
+      "text_tr": "Bana arkadaşını söyle, sana kim olduğunu söyleyeyim.",
+      "literal_en": "Tell me who your friend is, and I will tell you who you are.",
+      "meaning_tr": "İnsanın karakteri, değerleri ve alışkanlıkları seçtiği yakın çevresinden kolayca anlaşılır.",
+      "meaning_en": "A person's character and values are mirrored by the company they choose to keep.",
+      "origin_tr": "İnsanların benzer huylularla yakınlaşması gözlemine dayanan köklü bir toplumsal atasözüdür.",
+      "origin_en": "A time-honored proverb reflecting how closely our circles shape and reveal who we are.",
+      "example_tr": "Çevresindeki herkes çalışkan ve nazik; bana arkadaşını söyle, sana kim olduğunu söyleyeyim.",
+      "example_en": "Everyone around him is diligent and kind; tell me your friends and I'll tell you who you are.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "wise_words"
+      ],
+      "related_ids": [
+        37,
+        122,
+        39
+      ]
+    },
+    {
+      "id": 41,
+      "slug": "iyilik-yap-denize-at",
+      "text_tr": "İyilik yap, denize at; balık bilmezse Halik bilir.",
+      "literal_en": "Do good and cast it into the sea; if the fish does not know, the Creator knows.",
+      "meaning_tr": "İyiliği karşılık veya övgü beklemeden yap; insanlar kıymetini bilmese bile iyilik asla boşa gitmez.",
+      "meaning_en": "Do good without expecting applause or return; even if people forget, kindness is never wasted.",
+      "origin_tr": "Anadolu tasavvuf ve ahlak geleneğinde çıkarsız cömertliği anlatan en zarif atasözlerindendir.",
+      "origin_en": "A jewel of Anatolian ethical and Sufi heritage celebrating selfless generosity.",
+      "example_tr": "Teşekkür beklemeden yardım etti; iyilik yap denize at, balık bilmezse Halik bilir.",
+      "example_en": "She helped without waiting for thanks; cast kindness into the sea—it is never lost.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "gratitude",
+        "friendship",
+        "wise_words"
+      ],
+      "related_ids": [
+        36,
+        42,
+        26
+      ]
+    },
+    {
+      "id": 42,
+      "slug": "el-eli-yikar-iki-el-de-yuzu",
+      "text_tr": "El eli yıkar, iki el de yüzü.",
+      "literal_en": "One hand washes the other, and both hands wash the face.",
+      "meaning_tr": "Karşılıklı yardımlaşma hem iki tarafı güçlendirir hem de ortak bir güzelliğe ve başarıya hizmet eder.",
+      "meaning_en": "Mutual support strengthens both sides and achieves a greater shared outcome together.",
+      "origin_tr": "Günlük temizlik hareketinden yola çıkarak karşılıklı vefa ve dayanışmayı betimler.",
+      "origin_en": "Uses the everyday motion of washing one's face to illustrate effortless reciprocity.",
+      "example_tr": "Ben onun sunumunu düzelttim, o benim kodumu inceledi; el eli yıkar, iki el de yüzü.",
+      "example_en": "I polished her slides and she reviewed my code; one hand washes the other, and both wash the face.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        34,
+        35,
+        46
+      ]
+    },
+    {
+      "id": 43,
+      "slug": "dost-ile-ye-ic-alisveris-etme",
+      "text_tr": "Dost ile ye, iç, alışveriş etme.",
+      "literal_en": "Eat and drink with a friend, but do not trade with them.",
+      "meaning_tr": "Para ve çıkar hesapları en sağlam dostlukları bile zedeleyebilir; arkadaşlığı ticaretten ayrı tutmak iyidir.",
+      "meaning_en": "Money and business disputes can strain even deep bonds; keep friendship separate from trade.",
+      "origin_tr": "Çarşı ve pazar kültüründe dostluğu maddi kırgınlıklardan koruma tecrübesinden doğmuştur.",
+      "origin_en": "Born from bazaar life, preserving warm friendships from the friction of commercial haggling.",
+      "example_tr": "Ortak dükkân açmaktan vazgeçip arkadaş kalmayı seçtiler; dost ile ye, iç, alışveriş etme.",
+      "example_en": "They skipped opening a shop together to protect their bond; dine with friends, don't trade with them.",
+      "theme": "dostluk",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "caution"
+      ],
+      "related_ids": [
+        33,
+        66,
+        76
+      ]
+    },
+    {
+      "id": 44,
+      "slug": "can-ciger-kuzu-sarmasi",
+      "text_tr": "Can ciğer kuzu sarması",
+      "literal_en": "Soul, liver, and wrapped lamb dish",
+      "meaning_tr": "Birbirini çok seven, aralarından su sızmayan, son derece samimi ve yakın dost olmak.",
+      "meaning_en": "To be inseparable, deeply affectionate bosom friends.",
+      "origin_tr": "Türk mutfağındaki özenle sarılan 'kuzu sarması' yemeğiyle samimi yakınlığı birleştiren neşeli bir deyimdir.",
+      "origin_en": "Blends 'can ciğer' (dear as one's own soul) with a beloved wrapped lamb dish to evoke cozy closeness.",
+      "example_tr": "İlk gün çekingenlerdi ama bir haftada can ciğer kuzu sarması oldular.",
+      "example_en": "They were shy on day one, yet within a week they became thick as thieves.",
+      "theme": "dostluk",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        47,
+        33,
+        99
+      ]
+    },
+    {
+      "id": 45,
+      "slug": "sirtini-dayamak",
+      "text_tr": "Sırtını dayamak",
+      "literal_en": "To lean one's back against someone",
+      "meaning_tr": "Güçlü ve güvenilir bir dosta veya desteğe gönül rahatlığıyla güvenip yaslanmak.",
+      "meaning_en": "To rely with full confidence on someone dependable who has your back.",
+      "origin_tr": "Savaşta ve günlük yaşamda insanın arkasını kollayan dosta yaslanma imgesinden gelir.",
+      "origin_en": "Images standing back-to-back with a trusted ally who shields you from harm.",
+      "example_tr": "Hayatta sırtını dayayabileceğin birkaç gerçek dostun olması en büyük zenginliktir.",
+      "example_en": "Having a few true friends you can lean your back against is life's greatest wealth.",
+      "theme": "dostluk",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        33,
+        48,
+        38
+      ]
+    },
+    {
+      "id": 46,
+      "slug": "el-ele-vermek",
+      "text_tr": "El ele vermek",
+      "literal_en": "To give hand to hand",
+      "meaning_tr": "Ortak bir amaç uğruna güçlerini birleştirip dayanışma içinde çalışmak.",
+      "meaning_en": "To join hands and pool efforts toward a shared goal.",
+      "origin_tr": "Halk oyunlarındaki halay zincirinden imeceye kadar birlikteliği simgeleyen sade bir deyimdir.",
+      "origin_en": "Evokes linked hands in Anatolian circle dances and communal village harvests.",
+      "example_tr": "Köylüler el ele verip eski kütüphaneyi yeniden ayağa kaldırdı.",
+      "example_en": "The villagers joined hands and brought the old library back to life.",
+      "theme": "dostluk",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "effort",
+        "fresh_start"
+      ],
+      "related_ids": [
+        34,
+        38,
+        48
+      ]
+    },
+    {
+      "id": 47,
+      "slug": "yedigi-ictigi-ayri-gitmemek",
+      "text_tr": "Yediği içtiği ayrı gitmemek",
+      "literal_en": "What they eat and drink never go separately",
+      "meaning_tr": "Her anı paylaşacak, sofrasını bile ayrı kurmayacak kadar sıkı fıkı dost olmak.",
+      "meaning_en": "To be such close companions that they share every meal and moment together.",
+      "origin_tr": "Türk kültüründe aynı sofrayı paylaşmanın en yüksek kardeşlik göstergesi sayılmasından doğmuştur.",
+      "origin_en": "Grounded in Turkish table culture, where sharing every meal marks the deepest bond.",
+      "example_tr": "Çocukluktan beri yediği içtiği ayrı gitmeyen iki kadim dosttur onlar.",
+      "example_en": "Since childhood they have been inseparable friends who share everything.",
+      "theme": "dostluk",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        44,
+        36,
+        100
+      ]
+    },
+    {
+      "id": 48,
+      "slug": "omuz-omuza-vermek",
+      "text_tr": "Omuz omuza vermek",
+      "literal_en": "To put shoulder to shoulder",
+      "meaning_tr": "Zor bir iş veya mücadele karşısında yan yana durup birbirine güç katmak.",
+      "meaning_en": "To stand shoulder to shoulder and back one another through a tough challenge.",
+      "origin_tr": "Ağır yükleri birlikte sırtlayan insanların dayanışma duruşundan dile yerleşmiştir.",
+      "origin_en": "Comes from people bracing shoulder to shoulder to lift a heavy burden together.",
+      "example_tr": "Fırtına sonrası herkes omuz omuza verip hasarı hızla onardı.",
+      "example_en": "After the storm everyone stood shoulder to shoulder and repaired the damage quickly.",
+      "theme": "dostluk",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "hardship",
+        "effort"
+      ],
+      "related_ids": [
+        34,
+        45,
+        46
+      ]
+    },
+    {
+      "id": 49,
+      "slug": "emeksiz-yemek-olmaz",
+      "text_tr": "Emeksiz yemek olmaz.",
+      "literal_en": "There is no meal without effort.",
+      "meaning_tr": "Çaba harcamadan, alın teri dökmeden hiçbir kazanç ve başarı elde edilemez.",
+      "meaning_en": "Nothing worthwhile is earned without honest effort and hard work.",
+      "origin_tr": "'Emek' ve 'yemek' sözcüklerindeki ritmik uyakla Anadolu çalışma ahlakını tek cümlede özetler.",
+      "origin_en": "Pairs the rhyming words 'emek' (effort) and 'yemek' (meal) to distill the Anatolian work ethic.",
+      "example_tr": "İyi bir müzisyen olmak için her gün saatlerce çalışıyor; emeksiz yemek olmaz.",
+      "example_en": "She practices for hours every day to become a fine musician; no effort, no meal.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "wise_words"
+      ],
+      "related_ids": [
+        50,
+        53,
+        60
+      ]
+    },
+    {
+      "id": 50,
+      "slug": "isleyen-demir-pas-tutmaz",
+      "text_tr": "İşleyen demir pas tutmaz.",
+      "literal_en": "Working iron does not gather rust.",
+      "meaning_tr": "Sürekli çalışan, üreten ve zihnini diri tutan insan hantallaşmaz, yeteneğini hep canlı korur.",
+      "meaning_en": "A person who stays active and practiced stays sharp and never grows rusty.",
+      "origin_tr": "Demirci ocaklarında düzenli kullanılan aletlerin parlak kalıp bekleyenlerin paslanmasından gelir.",
+      "origin_en": "Born in village blacksmith shops where tools in daily use shine while idle iron rusts.",
+      "example_tr": "Emekli olduktan sonra da marangozluğa devam ediyor; işleyen demir pas tutmaz.",
+      "example_en": "Even after retiring he keeps woodworking; working iron never rusts.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "fresh_start"
+      ],
+      "related_ids": [
+        49,
+        55,
+        117
+      ]
+    },
+    {
+      "id": 51,
+      "slug": "bakarsan-bag-bakmazsan-dag-olur",
+      "text_tr": "Bakarsan bağ, bakmazsan dağ olur.",
+      "literal_en": "If you tend it, it becomes a vineyard; if you neglect it, it becomes a wild mountain.",
+      "meaning_tr": "Özen gösterilen ve emek verilen her iş, ilişki ya da yetenek verimli olur; ihmal edilen ise bozulur.",
+      "meaning_en": "Whatever you care for—work, craft, or relationships—flourishes; what you neglect turns wild.",
+      "origin_tr": "Anadolu bağcılığında düzenli budanan asmaların bereketini, bakımsız arazinin yabani otla kaplanmasını anlatır.",
+      "origin_en": "Contrasts a carefully tended Anatolian vineyard with neglected land reverting to rocky hillside.",
+      "example_tr": "Bahçeye her hafta vakit ayırınca çiçek açtı; bakarsan bağ, bakmazsan dağ olur.",
+      "example_en": "Tending the garden every week made it bloom; care makes a vineyard, neglect makes barren hills.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "patience"
+      ],
+      "related_ids": [
+        26,
+        49,
+        52
+      ]
+    },
+    {
+      "id": 52,
+      "slug": "tarlada-izi-olmayanin-harmanda-yuzu-olmaz",
+      "text_tr": "Tarlada izi olmayanın harmanda yüzü olmaz.",
+      "literal_en": "One who leaves no footprints in the field has no face at the threshing floor.",
+      "meaning_tr": "Bir işin zahmetli aşamasında emek vermeyen kişi, hasat ve ödül zamanında hak iddia edemez.",
+      "meaning_en": "Whoever did not contribute during the hard work has no right to claim a share of the harvest.",
+      "origin_tr": "Anadolu köylerinde ekimden harmana uzanan ortak tarım emeğinin adalet anlayışını yansıtır.",
+      "origin_en": "Reflects village harvest ethics from plowing to threshing: fair reward belongs to those who labored.",
+      "example_tr": "Proje boyunca yardım etmeyip ödülde öne çıkmaya çalıştı; tarlada izi olmayanın harmanda yüzü olmaz.",
+      "example_en": "He skipped all the work yet tried to claim credit; no footprints in the field, no face at harvest.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "wise_words"
+      ],
+      "related_ids": [
+        49,
+        54,
+        60
+      ]
+    },
+    {
+      "id": 53,
+      "slug": "zahmetsiz-rahmet-olmaz",
+      "text_tr": "Zahmetsiz rahmet olmaz.",
+      "literal_en": "There is no blessing without toil.",
+      "meaning_tr": "Büyük nimetler ve güzel sonuçlar ancak belirli bir zorluğa ve emeğe katlanılarak kazanılır.",
+      "meaning_en": "True blessings and meaningful success only arrive through genuine struggle and effort.",
+      "origin_tr": "Kafiyeli 'zahmet' ve 'rahmet' karşıtlığıyla Anadolu'da sabırlı çalışmayı yücelten klasik bir sözdür.",
+      "origin_en": "Pairs 'zahmet' (toil) and 'rahmet' (blessing/mercy) in a rhythmic reminder that growth takes effort.",
+      "example_tr": "Zirveye çıkmak yorucuydu ama manzarayı görünce değdi; zahmetsiz rahmet olmaz.",
+      "example_en": "The climb was grueling, yet the summit view made it worth it; no blessing comes without toil.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "hardship",
+        "gratitude"
+      ],
+      "related_ids": [
+        49,
+        2,
+        61
+      ]
+    },
+    {
+      "id": 54,
+      "slug": "yazin-basi-pisenin-kisin-asi-piser",
+      "text_tr": "Yazın başı pişenin kışın aşı pişer.",
+      "literal_en": "He whose head bakes in summer has his pot cooking in winter.",
+      "meaning_tr": "Gençliğinde veya fırsat varken güneş altında ter döken kişi, zor ve dar zamanlarda rahat eder.",
+      "meaning_en": "Those who work hard under the summer sun enjoy warmth and plenty when winter arrives.",
+      "origin_tr": "Yaz sıcağında hasat kaldırıp kışlık erzak hazırlayan çiftçilerin öngörülü yaşamından doğmuştur.",
+      "origin_en": "Sprung from Anatolian farmers harvesting under summer heat to keep the hearth fed through winter.",
+      "example_tr": "Gençliğinde çok çalışıp birikim yaptı, şimdi huzurlu; yazın başı pişenin kışın aşı pişer.",
+      "example_en": "She worked hard in her youth and saved wisely; bake in summer, and your pot simmers in winter.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "caution"
+      ],
+      "related_ids": [
+        52,
+        65,
+        68
+      ]
+    },
+    {
+      "id": 55,
+      "slug": "nerede-hareket-orada-bereket",
+      "text_tr": "Nerede hareket, orada bereket.",
+      "literal_en": "Where there is movement, there is abundance.",
+      "meaning_tr": "Çalışkanlık, canlılık ve girişimcilik olan yerde mutlaka bolluk ve verimlilik artar.",
+      "meaning_en": "Energy, initiative, and lively activity naturally draw prosperity and abundance.",
+      "origin_tr": "Çarşıların ve işlek yolların ticari canlılığını anlatan iyimser bir Anadolu sözüdür.",
+      "origin_en": "An upbeat bazaar proverb associating bustling activity with vitality and good fortune.",
+      "example_tr": "Sabah erkenden dükkânı açıp işe koyuldular; nerede hareket, orada bereket.",
+      "example_en": "They opened the shop early and got straight to work; where there is motion, there is plenty.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "fresh_start"
+      ],
+      "related_ids": [
+        50,
+        56,
+        63
+      ]
+    },
+    {
+      "id": 56,
+      "slug": "erken-kalkan-yol-alir",
+      "text_tr": "Erken kalkan yol alır.",
+      "literal_en": "The one who rises early covers distance.",
+      "meaning_tr": "İşine zamanında ve erken başlayan kişi rakiplerinden önde olur, hedefine daha çabuk ulaşır.",
+      "meaning_en": "Starting early gives you momentum and carries you far ahead of the day.",
+      "origin_tr": "Gün doğmadan yola çıkan kervanların serin saatlerde uzun mesafe kat etmesine dayanır.",
+      "origin_en": "Recalls caravans departing before sunrise to cover vast miles before the midday heat.",
+      "example_tr": "Sabah altıda çalışmaya başlayınca öğlene tüm işini bitirdi; erken kalkan yol alır.",
+      "example_en": "Starting at six in the morning, she finished by noon; the early riser covers the road.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "fresh_start"
+      ],
+      "related_ids": [
+        55,
+        82,
+        88
+      ]
+    },
+    {
+      "id": 57,
+      "slug": "at-binenin-kilic-kusananin",
+      "text_tr": "At binenin, kılıç kuşananın.",
+      "literal_en": "The horse belongs to the rider, the sword to the one who straps it on.",
+      "meaning_tr": "Bir araç veya imkân, ona sadece sahip olanın değil, onu ustalıkla kullanıp hak edenindir.",
+      "meaning_en": "Tools and opportunities truly belong to those with the skill and courage to wield them.",
+      "origin_tr": "Orta Asya ve Anadolu bozkır geleneğinde binicilik ve ustalık onurunu anlatan köklü bir sözdür.",
+      "origin_en": "Harks back to Central Asian and Anatolian horsemanship, where mastery conferred true ownership.",
+      "example_tr": "En pahalı kamerayı almak yetmez, göz ve emek ister; at binenin, kılıç kuşananın.",
+      "example_en": "Buying the priciest camera isn't enough without craft; the horse belongs to the rider.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "wise_words"
+      ],
+      "related_ids": [
+        27,
+        59,
+        64
+      ]
+    },
+    {
+      "id": 58,
+      "slug": "tasima-su-ile-degirmen-donmez",
+      "text_tr": "Taşıma su ile değirmen dönmez.",
+      "literal_en": "A mill will not turn with carried water.",
+      "meaning_tr": "Kendi öz kaynağı ve sürekli emeği olmayan bir iş dışarıdan geçici desteklerle ayakta kalamaz.",
+      "meaning_en": "Temporary outside help cannot sustain an endeavor that lacks its own steady engine and effort.",
+      "origin_tr": "Su değirmenlerinin ancak kesintisiz bir akarsuyla çalışabileceği gerçeğinden doğmuştur.",
+      "origin_en": "Drawn from watermills, which demand a living stream rather than buckets hauled by hand.",
+      "example_tr": "Kendi disiplinini kurmalısın, sürekli hatırlatmayla olmaz; taşıma su ile değirmen dönmez.",
+      "example_en": "You need your own steady discipline rather than constant nudges; carried water won't turn a mill.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "caution"
+      ],
+      "related_ids": [
+        10,
+        49,
+        126
+      ]
+    },
+    {
+      "id": 59,
+      "slug": "her-yigidin-bir-yogurt-yiyisi-vardir",
+      "text_tr": "Her yiğidin bir yoğurt yiyişi vardır.",
+      "literal_en": "Every brave soul has their own way of eating yogurt.",
+      "meaning_tr": "Her ustanın ve çalışkan insanın aynı işi başarmak için kendine özgü bir yöntemi ve üslubu vardır.",
+      "meaning_en": "Every capable craftsperson has their own distinctive style and method for getting work done.",
+      "origin_tr": "Türk mutfağının vazgeçilmezi yoğurt üzerinden kişisel üslup ve özgünlüğe saygıyı mizahi dille anlatır.",
+      "origin_en": "Uses Turkey's beloved staple yogurt in a warm, humorous tribute to individual craft and style.",
+      "example_tr": "Onun çalışma düzeni farklı ama sonuç hep kusursuz; her yiğidin bir yoğurt yiyişi vardır.",
+      "example_en": "Her workflow looks unconventional, yet the result is spotless; every soul eats yogurt their own way.",
+      "theme": "emek",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "wise_words"
+      ],
+      "related_ids": [
+        57,
+        27,
+        64
+      ]
+    },
+    {
+      "id": 60,
+      "slug": "alin-teri-dokmek",
+      "text_tr": "Alın teri dökmek",
+      "literal_en": "To shed sweat from one's brow",
+      "meaning_tr": "Bir şeyi hak etmek için dürüstçe, yorularak ve büyük bir emek vererek çalışmak.",
+      "meaning_en": "To earn something honestly through hard, dedicated physical or mental labor.",
+      "origin_tr": "Helal kazancı ve onurlu çalışmayı alın teriyle özdeşleştiren kadim bir Türkçe deyimdir.",
+      "origin_en": "Equates sweat of the brow with honorable, self-earned livelihood across Anatolian culture.",
+      "example_tr": "Bu evi yıllarca alın teri dökerek, kimseye muhtaç olmadan aldı.",
+      "example_en": "He bought this home through years of honest sweat without owing anyone a favor.",
+      "theme": "emek",
+      "kind": "deyim",
+      "moods": [
+        "effort",
+        "gratitude"
+      ],
+      "related_ids": [
+        49,
+        52,
+        61
+      ]
+    },
+    {
+      "id": 61,
+      "slug": "ekmegini-tastan-cikarmak",
+      "text_tr": "Ekmeğini taştan çıkarmak",
+      "literal_en": "To extract one's bread from stone",
+      "meaning_tr": "En zor ve elverişsiz koşullarda bile çalışkanlığıyla geçimini sağlayabilmek.",
+      "meaning_en": "To make a living through sheer grit and resourcefulness even in the harshest conditions.",
+      "origin_tr": "Anadolu'nun kıraç topraklarında bile yılmadan çalışan emekçilerin direncini betimler.",
+      "origin_en": "Honors resilient workers able to coax a livelihood even from Anatolia's rocky, arid soil.",
+      "example_tr": "Nereye gitse bir yolunu bulur, ekmeğini taştan çıkarır.",
+      "example_en": "Wherever he goes he finds a way and pulls his bread straight out of stone.",
+      "theme": "emek",
+      "kind": "deyim",
+      "moods": [
+        "effort",
+        "hardship"
+      ],
+      "related_ids": [
+        60,
+        53,
+        13
+      ]
+    },
+    {
+      "id": 62,
+      "slug": "dirsek-curutmek",
+      "text_tr": "Dirsek çürütmek",
+      "literal_en": "To wear down one's elbows",
+      "meaning_tr": "Bir ilmi, mesleği veya uzmanlığı öğrenmek için masanın başında yıllarca sabırla çalışmak.",
+      "meaning_en": "To spend long years studying diligently at a desk to master a craft or field.",
+      "origin_tr": "Kitap ve rahle başında dirseklerini dayayarak uzun yıllar okuyan talebelerden dile geçmiştir.",
+      "origin_en": "Pictures generations of scholars leaning their elbows over manuscripts and desks for years.",
+      "example_tr": "Bu uzmanlığa kolay gelmedi, kütüphanelerde yıllarca dirsek çürüttü.",
+      "example_en": "She didn't reach this mastery overnight; she wore down her elbows in libraries for years.",
+      "theme": "emek",
+      "kind": "deyim",
+      "moods": [
+        "effort",
+        "patience"
+      ],
+      "related_ids": [
+        12,
+        49,
+        64
+      ]
+    },
+    {
+      "id": 63,
+      "slug": "kollarini-sivamak",
+      "text_tr": "Kollarını sıvamak",
+      "literal_en": "To roll up one's sleeves",
+      "meaning_tr": "Zorlu veya önemli bir işe kararlılıkla, hevesle ve tüm gücüyle girişmek.",
+      "meaning_en": "To roll up one's sleeves and dive decisively into a demanding task.",
+      "origin_tr": "Fiziksel bir işe başlamadan önce gömlek kollarını toplama hareketinden mecaza dönüşmüştür.",
+      "origin_en": "Comes directly from rolling up shirt sleeves before tackling hands-on labor.",
+      "example_tr": "Eski taş evi onarmak için tüm aile kollarını sıvadı.",
+      "example_en": "The whole family rolled up their sleeves to restore the old stone house.",
+      "theme": "emek",
+      "kind": "deyim",
+      "moods": [
+        "effort",
+        "fresh_start"
+      ],
+      "related_ids": [
+        55,
+        64,
+        46
+      ]
+    },
+    {
+      "id": 64,
+      "slug": "canla-basla-calismak",
+      "text_tr": "Canla başla çalışmak",
+      "literal_en": "To work with soul and head",
+      "meaning_tr": "Bütün gönlünü, aklını ve enerjisini vererek büyük bir özveriyle çabalamak.",
+      "meaning_en": "To pour one's heart, mind, and wholehearted energy into a task.",
+      "origin_tr": "Türkçede tam adanmışlığı anlatan 'can ve baş' ikilemesinin emekle birleşmesinden doğmuştur.",
+      "origin_en": "Uses the pairing of 'can' (soul) and 'baş' (head) to express total devotion to a craft.",
+      "example_tr": "Serginin yetişmesi için tüm ekip gece gündüz canla başla çalıştı.",
+      "example_en": "The whole team worked heart and soul day and night so the exhibition opened on time.",
+      "theme": "emek",
+      "kind": "deyim",
+      "moods": [
+        "effort",
+        "friendship"
+      ],
+      "related_ids": [
+        63,
+        60,
+        48
+      ]
+    },
+    {
+      "id": 65,
+      "slug": "sakla-samani-gelir-zamani",
+      "text_tr": "Sakla samanı, gelir zamanı.",
+      "literal_en": "Save the hay, its time will come.",
+      "meaning_tr": "Bugün önemsiz görünen bir saman parçası bile ileride ihtiyaç duyulduğunda çok değerli olabilir; tutumlu ol.",
+      "meaning_en": "Save even humble things that look useless today; a time will come when you truly need them.",
+      "origin_tr": "Hasattan arta kalan samanın kışın hayvan yemi olarak hayat kurtarmasına dayanan Anadolu tutumluluğudur.",
+      "origin_en": "Born on Anatolian farms where leftover harvest hay saved livestock through harsh winters.",
+      "example_tr": "Eski yedek parçaları atmadım, sakla samanı gelir zamanı dedim; bugün çok işime yaradı.",
+      "example_en": "I kept the spare parts thinking save the hay for its time, and today they saved the day.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "patience"
+      ],
+      "related_ids": [
+        68,
+        1,
+        54
+      ]
+    },
+    {
+      "id": 66,
+      "slug": "ayagini-yorganina-gore-uzat",
+      "text_tr": "Ayağını yorganına göre uzat.",
+      "literal_en": "Stretch your feet according to your quilt.",
+      "meaning_tr": "Harcamalarını ve planlarını gelirine, imkânlarına göre ayarla; boyundan büyük borca girme.",
+      "meaning_en": "Live within your means and match your spending to what you can truly afford.",
+      "origin_tr": "Kısa yorgandan dışarı çıkan ayakların üşümesi gibi gerçekçi ve sıcak bir ev benzetmesinden doğmuştur.",
+      "origin_en": "Uses the homely image of feet freezing outside a short quilt to teach financial balance.",
+      "example_tr": "Yeni bütçemizi yaparken ayağını yorganına göre uzat kuralını hiç bozmadık.",
+      "example_en": "When setting our new budget, we stuck strictly to stretching our feet to fit our quilt.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        68,
+        71,
+        43
+      ]
+    },
+    {
+      "id": 67,
+      "slug": "sutten-agzi-yanan-yogurdu-ufleyerek-yer",
+      "text_tr": "Sütten ağzı yanan yoğurdu üfleyerek yer.",
+      "literal_en": "One whose mouth was burned by milk blows on yogurt before eating.",
+      "meaning_tr": "Bir konuda kötü deneyim yaşayan kişi, benzer durumlarda gereğinden fazla bile tedbirli davranır.",
+      "meaning_en": "After being burned once, a person becomes extra cautious even around harmless-looking situations.",
+      "origin_tr": "Sıcak süt ile soğuk yoğurt arasındaki mizahi karşıtlıkla deneyimin getirdiği ihtiyatı anlatır.",
+      "origin_en": "Uses the witty contrast between scalding milk and cool yogurt to capture learned caution.",
+      "example_tr": "Eski ortağından zarar görünce şimdi her maddeyi okuyor; sütten ağzı yanan yoğurdu üfleyerek yer.",
+      "example_en": "After a bad partnership he checks every clause; burned by milk, he blows even on yogurt.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        28,
+        73,
+        79
+      ]
+    },
+    {
+      "id": 68,
+      "slug": "ak-akce-kara-gun-icindir",
+      "text_tr": "Ak akçe kara gün içindir.",
+      "literal_en": "The white silver coin is for a dark day.",
+      "meaning_tr": "Bolluk zamanında biriktirilen para, beklenmedik darlık ve sıkıntı günlerinde insanı korur.",
+      "meaning_en": "Money saved in good times shields you when unexpected hardship strikes.",
+      "origin_tr": "Osmanlı gümüş parası 'akçe'nin beyazlığı ile darlık anlamındaki 'kara gün' karşıtlığından doğmuştur.",
+      "origin_en": "Contrasts the bright Ottoman silver coin 'akçe' with 'kara gün' (dark days of need).",
+      "example_tr": "Her maaştan bir kenara mutlaka ayırır; ak akçe kara gün içindir.",
+      "example_en": "She sets aside part of every paycheck; a bright coin is kept for a dark day.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "hardship"
+      ],
+      "related_ids": [
+        65,
+        66,
+        71
+      ]
+    },
+    {
+      "id": 69,
+      "slug": "dereyi-gormeden-pacalari-sivama",
+      "text_tr": "Dereyi görmeden paçaları sıvama.",
+      "literal_en": "Do not roll up your trouser legs before seeing the stream.",
+      "meaning_tr": "Bir iş kesinleşmeden veya ortada somut bir durum yokken erken sevince ya da hazırlığa kapılma.",
+      "meaning_en": "Do not celebrate or make premature moves before the outcome is actually in sight.",
+      "origin_tr": "Yolcuların su derinliğini görmeden ıslanmamak için erkenden paça toplamasını hicveder.",
+      "origin_en": "Gently pokes fun at travelers rolling up their pants long before reaching the riverbank.",
+      "example_tr": "İmzalar atılmadan kutlama yapmayalım; dereyi görmeden paçaları sıvama.",
+      "example_en": "Let's not celebrate before the signatures are dry; don't roll up your cuffs before the creek.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "patience"
+      ],
+      "related_ids": [
+        5,
+        76,
+        80
+      ]
+    },
+    {
+      "id": 70,
+      "slug": "su-uyur-dusman-uyumaz",
+      "text_tr": "Su uyur, düşman uyumaz.",
+      "literal_en": "Water sleeps, the enemy does not sleep.",
+      "meaning_tr": "Durgun ve sakin görünen anlarda bile gevşememek, tehlikelere karşı her zaman uyanık olmak gerekir.",
+      "meaning_en": "Never drop your guard even when everything looks calm; threats stay alert.",
+      "origin_tr": "Gece durgunlaşan derelerin aksine pusudaki tehlikenin daima uyanık olduğunu öğütleyen sınır kültürü sözüdür.",
+      "origin_en": "Born along historic frontiers, contrasting a quiet midnight river with a watchful adversary.",
+      "example_tr": "Sistem sorunsuz çalışsa da güvenlik yedeklerini bırakma; su uyur, düşman uyumaz.",
+      "example_en": "Even when the system looks quiet, keep your backups ready; water sleeps, risk does not.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution"
+      ],
+      "related_ids": [
+        77,
+        79,
+        74
+      ]
+    },
+    {
+      "id": 71,
+      "slug": "guvenme-varliga-dusersin-darliga",
+      "text_tr": "Güvenme varlığa, düşersin darlığa.",
+      "literal_en": "Do not trust in abundance, or you will fall into scarcity.",
+      "meaning_tr": "Eldeki bolluğa güvenip savurganlık yapan kişi bir gün beklenmedik bir yoklukla karşılaşabilir.",
+      "meaning_en": "Taking prosperity for granted and spending carelessly can quickly lead to hardship.",
+      "origin_tr": "'Varlık' ve 'darlık' kafiyesiyle refah günlerinde bile ölçülü olmayı hatırlatan Anadolu atasözüdür.",
+      "origin_en": "Uses the rhyme of 'varlık' (plenty) and 'darlık' (scarcity) to urge steady stewardship.",
+      "example_tr": "İşler iyi giderken de tasarrufu elden bırakmadı; güvenme varlığa, düşersin darlığa.",
+      "example_en": "Even during boom times he stayed frugal; rely blindly on plenty and you'll fall into want.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "gratitude"
+      ],
+      "related_ids": [
+        66,
+        68,
+        65
+      ]
+    },
+    {
+      "id": 72,
+      "slug": "atesle-barut-bir-arada-durmaz",
+      "text_tr": "Ateşle barut bir arada durmaz.",
+      "literal_en": "Fire and gunpowder cannot stay together.",
+      "meaning_tr": "Birleştiğinde çatışma veya tehlike doğuracak iki zıt ya da riskli unsur yan yana bırakılmamalıdır.",
+      "meaning_en": "Volatile forces that are bound to clash or spark trouble must be kept safely apart.",
+      "origin_tr": "Barutun kıvılcımla anında parlaması üzerinden önleyici tedbirin önemini anlatır.",
+      "origin_en": "Draws on the explosive pairing of spark and powder to warn against preventable crises.",
+      "example_tr": "Tartışmalı iki grubu aynı odada bırakmak doğru değil; ateşle barut bir arada durmaz.",
+      "example_en": "Putting two feuding sides in the same room is unwise; fire and gunpowder never mix.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        70,
+        74,
+        118
+      ]
+    },
+    {
+      "id": 73,
+      "slug": "son-pismanlik-fayda-etmez",
+      "text_tr": "Son pişmanlık fayda etmez.",
+      "literal_en": "Late regret brings no benefit.",
+      "meaning_tr": "Hata yapıldıktan sonra üzülmek sonucu değiştirmez; asıl marifet adım atmadan önce düşünmektir.",
+      "meaning_en": "Remorse after the fact cannot undo damage; wisdom lies in foresight before acting.",
+      "origin_tr": "Geri dönüşsüz hatalara karşı sağduyulu karar almayı öğütleyen yalın bir uyarı atasözüdür.",
+      "origin_en": "A crisp warning that hindsight cannot repair what forethought could have prevented.",
+      "example_tr": "Yola çıkmadan lastikleri kontrol et; son pişmanlık fayda etmez.",
+      "example_en": "Check the tires before hitting the road; regret afterward won't help.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        5,
+        67,
+        91
+      ]
+    },
+    {
+      "id": 74,
+      "slug": "korkulu-ruya-gormektense-uyanik-yatmak-yegdir",
+      "text_tr": "Korkulu rüya görmektense uyanık yatmak yeğdir.",
+      "literal_en": "Better to lie awake than to suffer a fearful dream.",
+      "meaning_tr": "Riskli ve kaygı verici bir işe girip tedirgin olmaktansa o tehlikeden baştan uzak durmak daha iyidir.",
+      "meaning_en": "It is better to forgo a risky venture altogether than to live under constant dread.",
+      "origin_tr": "Huzuru belirsiz kazançtan üstün tutan Anadolu sağduyusunun şiirsel bir ifadesidir.",
+      "origin_en": "A poetic Anatolian defense of peace of mind over anxious, high-risk gambles.",
+      "example_tr": "Şüpheli ortaklığı reddetti; korkulu rüya görmektense uyanık yatmak yeğdir dedi.",
+      "example_en": "She turned down the shady deal, saying it's better to stay awake than have nightmares.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "patience"
+      ],
+      "related_ids": [
+        70,
+        72,
+        75
+      ]
+    },
+    {
+      "id": 75,
+      "slug": "ucuz-etin-yahnisi-yavan-olur",
+      "text_tr": "Ucuz etin yahnisi yavan olur.",
+      "literal_en": "Stew made from cheap meat turns out bland.",
+      "meaning_tr": "Sırf ucuz diye kalitesiz malzeme veya özensiz yol seçilirse ortaya doyurucu bir sonuç çıkmaz.",
+      "meaning_en": "Cutting corners with cheap materials or shortcuts inevitably produces a disappointing result.",
+      "origin_tr": "Geleneksel Türk mutfağında iyi yemeğin temelinin kaliteli malzeme olduğu bilgisinden doğmuştur.",
+      "origin_en": "Comes from Turkish kitchen wisdom: a memorable stew can never hide poor ingredients.",
+      "example_tr": "Dayanıklı malzeme al ki iki kez uğraşma; ucuz etin yahnisi yavan olur.",
+      "example_en": "Buy sturdy materials so you don't redo the work; cheap meat makes a bland stew.",
+      "theme": "tedbir",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        29,
+        74,
+        127
+      ]
+    },
+    {
+      "id": 76,
+      "slug": "isi-siki-tutmak",
+      "text_tr": "İşi sıkı tutmak",
+      "literal_en": "To hold the work tight",
+      "meaning_tr": "Bir işi gevşetmeden, ciddiyetle ve gerekli tüm önlemleri alarak takip etmek.",
+      "meaning_en": "To stay disciplined, attentive, and thorough without letting standards slip.",
+      "origin_tr": "Dizgini veya aleti elden kaçırmadan sıkıca kavrama imgesinden günlük dile yerleşmiştir.",
+      "origin_en": "Draws on holding reins or tools firmly so control is never lost mid-task.",
+      "example_tr": "Teslim tarihi yaklaşırken işi sıkı tuttuk ve sıfır hatayla bitirdik.",
+      "example_en": "As the deadline neared we held a tight grip on the work and finished error-free.",
+      "theme": "tedbir",
+      "kind": "deyim",
+      "moods": [
+        "caution",
+        "effort"
+      ],
+      "related_ids": [
+        29,
+        69,
+        77
+      ]
+    },
+    {
+      "id": 77,
+      "slug": "tetikte-durmak",
+      "text_tr": "Tetikte durmak",
+      "literal_en": "To stand on the trigger",
+      "meaning_tr": "Olası bir gelişmeye veya tehlikeye karşı her an hazır, uyanık ve dikkatli beklemek.",
+      "meaning_en": "To remain alert and poised to respond at a moment's notice.",
+      "origin_tr": "Nöbet bekleyenlerin anında karşılık vermeye hazır duruşundan Türkçeye geçmiştir.",
+      "origin_en": "Derived from sentries keeping alert and ready to react without hesitation.",
+      "example_tr": "Piyasa dalgalanırken fırsatları kaçırmamak için tetikte duruyorlar.",
+      "example_en": "With the market shifting, they are staying on their toes so nothing catches them off guard.",
+      "theme": "tedbir",
+      "kind": "deyim",
+      "moods": [
+        "caution"
+      ],
+      "related_ids": [
+        70,
+        79,
+        76
+      ]
+    },
+    {
+      "id": 78,
+      "slug": "agzini-siki-tutmak",
+      "text_tr": "Ağzını sıkı tutmak",
+      "literal_en": "To keep one's mouth shut tight",
+      "meaning_tr": "Kendisine emanet edilen sırrı veya önemli bilgiyi kimseye açmamak, ketum davranmak.",
+      "meaning_en": "To keep a secret or sensitive information strictly confidential.",
+      "origin_tr": "Sır saklamayı güvenin temeli gören geleneksel dostluk ve esnaf adabından gelir.",
+      "origin_en": "Reflects traditional guild and friendship codes where keeping confidences was sacred.",
+      "example_tr": "Sürpriz bozulmasın diye haftalarca ağzını sıkı tuttu.",
+      "example_en": "She kept her lips sealed for weeks so the surprise wouldn't be spoiled.",
+      "theme": "tedbir",
+      "kind": "deyim",
+      "moods": [
+        "caution",
+        "friendship"
+      ],
+      "related_ids": [
+        20,
+        25,
+        31
+      ]
+    },
+    {
+      "id": 79,
+      "slug": "gozunu-dort-acmak",
+      "text_tr": "Gözünü dört açmak",
+      "literal_en": "To open one's eyes fourfold",
+      "meaning_tr": "Aldanmamak veya bir ayrıntıyı kaçırmamak için olağanüstü dikkatli ve uyanık olmak.",
+      "meaning_en": "To stay doubly vigilant and observant so no detail or trap slips past.",
+      "origin_tr": "İki göz yetmezmiş gibi dikkati ikiye katlama mübalağasıyla Türkçenin en canlı deyimlerindendir.",
+      "origin_en": "Playfully doubles a person's two eyes to four to convey razor-sharp alertness.",
+      "example_tr": "Kalabalık pazarda cüzdanına sahip çık, gözünü dört aç.",
+      "example_en": "Watch your wallet in the crowded bazaar—keep your eyes wide open.",
+      "theme": "tedbir",
+      "kind": "deyim",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        32,
+        70,
+        77
+      ]
+    },
+    {
+      "id": 80,
+      "slug": "nabzini-yoklamak",
+      "text_tr": "Nabzını yoklamak",
+      "literal_en": "To feel someone's pulse",
+      "meaning_tr": "Bir adım atmadan önce karşısındakinin düşüncesini, tepkisini veya ortamın havasını ölçmek.",
+      "meaning_en": "To test the waters and gauge someone's mood or stance before making a move.",
+      "origin_tr": "Hekimlerin hastanın durumunu bilekten nabız sayarak anlaması uygulamasından mecaza dönüşmüştür.",
+      "origin_en": "Borrowed from physicians checking a patient's pulse to read their condition before acting.",
+      "example_tr": "Teklifi sunmadan önce ekibin nabzını yoklayıp çekinceleri öğrendi.",
+      "example_en": "Before pitching the plan, she took the team's pulse to surface any concerns.",
+      "theme": "tedbir",
+      "kind": "deyim",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        69,
+        29,
+        19
+      ]
+    },
+    {
+      "id": 81,
+      "slug": "vakit-nakittir",
+      "text_tr": "Vakit nakittir.",
+      "literal_en": "Time is cash.",
+      "meaning_tr": "Zaman para kadar, hatta ondan da kıymetlidir; boşa harcanan her an geri getirilemez.",
+      "meaning_en": "Time is as precious as ready money—never squander hours you cannot earn back.",
+      "origin_tr": "Osmanlı ticaret ve zanaat kültüründe 'vakit' ile 'nakit' sözcüklerinin ses uyumuyla yerleşmiştir.",
+      "origin_en": "Paired the rhyming Ottoman words 'vakit' (time) and 'nakit' (cash) into a crisp motto.",
+      "example_tr": "Toplantıyı uzatmadan karara bağlayalım; vakit nakittir.",
+      "example_en": "Let's reach a decision without dragging the meeting out; time is money.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "wise_words"
+      ],
+      "related_ids": [
+        82,
+        83,
+        92
+      ]
+    },
+    {
+      "id": 82,
+      "slug": "bugunun-isini-yarina-birakma",
+      "text_tr": "Bugünün işini yarına bırakma.",
+      "literal_en": "Do not leave today's work for tomorrow.",
+      "meaning_tr": "Yapılması gereken işleri ertelemek yükü büyütür ve fırsatları kaçırmaya yol açar.",
+      "meaning_en": "Procrastination piles up tomorrow's burdens; handle what you can right now.",
+      "origin_tr": "Anadolu çalışma disiplininin ertelemeye karşı en temel ve doğrudan öğüdüdür.",
+      "origin_en": "Anatolian work discipline at its purest, warning against the quiet trap of delay.",
+      "example_tr": "Yorgun olsa da raporu akşamdan bitirdi; bugünün işini yarına bırakma dedi.",
+      "example_en": "Though tired, she finished the report that evening—never leave today's work for tomorrow.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "caution"
+      ],
+      "related_ids": [
+        81,
+        56,
+        83
+      ]
+    },
+    {
+      "id": 83,
+      "slug": "demir-tavinda-dovulur",
+      "text_tr": "Demir tavında dövülür.",
+      "literal_en": "Iron is forged while it is at its glowing heat.",
+      "meaning_tr": "Her iş en uygun zamanı ve fırsatı geldiğinde yapılmalıdır; geç kalınırsa şekil vermek zorlaşır.",
+      "meaning_en": "Act while the moment is ripe and receptive; once it cools, the chance hardens.",
+      "origin_tr": "Demircilerin kızıllaşmış demiri tam kıvamındayken ('tavında') örste biçimlendirmesinden doğmuştur.",
+      "origin_en": "From the blacksmith's forge, where iron yields to the hammer only at the exact 'tav' temperature.",
+      "example_tr": "İlgi bu kadar yüksekken ürünü çıkaralım; demir tavında dövülür.",
+      "example_en": "Let's launch while interest is glowing hot; iron must be struck at the right heat.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "fresh_start",
+        "effort"
+      ],
+      "related_ids": [
+        81,
+        82,
+        96
+      ]
+    },
+    {
+      "id": 84,
+      "slug": "gun-dogmadan-neler-dogar",
+      "text_tr": "Gün doğmadan neler doğar.",
+      "literal_en": "What things may be born before the sun rises.",
+      "meaning_tr": "Gelecek her an umulmadık güzel gelişmelere açıktır; sabah olmadan umudu kesmemelidir.",
+      "meaning_en": "Unexpected turns and fresh possibilities can appear before dawn; never lose hope too soon.",
+      "origin_tr": "Sabahın getireceği sürprizlere duyulan kadim umutla karanlık geceleri aydınlatan halk sözüdür.",
+      "origin_en": "Expresses enduring optimism that a single night can turn fortune around by sunrise.",
+      "example_tr": "Yarınki görüşme için kaygılanma, gün doğmadan neler doğar.",
+      "example_en": "Don't despair about tomorrow's meeting; who knows what good may be born before sunrise.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "fresh_start",
+        "patience",
+        "hardship"
+      ],
+      "related_ids": [
+        11,
+        7,
+        9
+      ]
+    },
+    {
+      "id": 85,
+      "slug": "eski-camlar-bardak-oldu",
+      "text_tr": "Eski çamlar bardak oldu.",
+      "literal_en": "The old pine trees have become drinking cups.",
+      "meaning_tr": "Zamanla koşullar, alışkanlıklar ve devir tamamen değişti; artık eski usullerle düşünülemez.",
+      "meaning_en": "Times have completely changed—the old ways are long gone and turned into something new.",
+      "origin_tr": "Anadolu'da çam ağacından oyulan ahşap su kaplarına ('bardak') atıfla değişen devri mizahla anlatır.",
+      "origin_en": "Refers to wooden cups carved from felled Anatolian pines, playfully marking how eras move on.",
+      "example_tr": "Artık her şey dijital yürüyor, eski çamlar bardak oldu.",
+      "example_en": "Everything runs digitally now; the old pines have long since been carved into cups.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "fresh_start",
+        "wise_words"
+      ],
+      "related_ids": [
+        86,
+        96,
+        89
+      ]
+    },
+    {
+      "id": 86,
+      "slug": "zaman-sana-uymazsa-sen-zamana-uy",
+      "text_tr": "Zaman sana uymazsa sen zamana uy.",
+      "literal_en": "If the times do not adapt to you, adapt yourself to the times.",
+      "meaning_tr": "Değişen çağa ve koşullara inatla direnmek yerine esnek olup kendini yenilemek bilgeliktir.",
+      "meaning_en": "Rather than resisting a changing era, stay flexible and evolve with the times.",
+      "origin_tr": "Çağın gereklerine ayak uydurabilmeyi öğütleyen pragmatik bir Türk hikmet sözüdür.",
+      "origin_en": "A pragmatic piece of Turkish wisdom encouraging adaptability over rigid nostalgia.",
+      "example_tr": "Yeni araçları öğrenmek başta zor geldi ama zaman sana uymazsa sen zamana uy.",
+      "example_en": "Learning the new tools felt steep at first, yet if the times won't bend to you, bend with them.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "fresh_start",
+        "wise_words"
+      ],
+      "related_ids": [
+        85,
+        83,
+        126
+      ]
+    },
+    {
+      "id": 87,
+      "slug": "araba-devrilince-yol-gosteren-cok-olur",
+      "text_tr": "Araba devrilince yol gösteren çok olur.",
+      "literal_en": "Once the cart tips over, many appear to show the road.",
+      "meaning_tr": "Bir iş ters gittikten sonra herkes akıl verir; oysa değerli olan hata olmadan önce uyarıda bulunmaktır.",
+      "meaning_en": "Everyone offers clever advice after a mishap; helpful guidance arrives before the cart overturns.",
+      "origin_tr": "Bozuk köy yollarında devrilen kağnıların başında toplanan seyircileri iğneleyen Anadolu atasözüdür.",
+      "origin_en": "Satirizes bystanders who lecture a driver only after the oxcart has already tipped over.",
+      "example_tr": "Planı sorarken kimse konuşmadı, şimdi herkes eleştiriyor; araba devrilince yol gösteren çok olur.",
+      "example_en": "Nobody spoke up during planning, yet now everyone critiques; once the cart tips, advisors abound.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "caution"
+      ],
+      "related_ids": [
+        73,
+        91,
+        19
+      ]
+    },
+    {
+      "id": 88,
+      "slug": "aksamin-hayrindan-sabahin-serri-iyidir",
+      "text_tr": "Akşamın hayrından sabahın şerri iyidir.",
+      "literal_en": "Morning's trouble is better than evening's blessing.",
+      "meaning_tr": "Gece yorgunluğu ve karanlığında acele karar vermektense, sabahın dinç zihni ve aydınlığıyla işe başlamak daha iyidir.",
+      "meaning_en": "Even a bumpy fresh morning beats trying to resolve tricky matters in late-night fatigue.",
+      "origin_tr": "Yolculuk ve kararlarda gün ışığını ve dinlenmiş aklı geceye tercih eden geleneksel bir öğüttür.",
+      "origin_en": "Favors daylight and a rested mind over evening exhaustion when traveling or deciding.",
+      "example_tr": "Gece yarısı tartışmayalım, yarın konuşuruz; akşamın hayrından sabahın şerri iyidir.",
+      "example_en": "Let's not argue at midnight and talk at dawn; morning's trouble beats evening's blessing.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "caution",
+        "fresh_start"
+      ],
+      "related_ids": [
+        56,
+        11,
+        84
+      ]
+    },
+    {
+      "id": 89,
+      "slug": "yolcu-yolunda-gerek",
+      "text_tr": "Yolcu yolunda gerek.",
+      "literal_en": "A traveler belongs on their road.",
+      "meaning_tr": "Bir hedefe koyulan kişi gereksiz yere oyalanmamalı, vakti geldiğinde kararlılıkla yoluna devam etmelidir.",
+      "meaning_en": "When it is time to move forward, do not linger—a traveler belongs out on the road.",
+      "origin_tr": "Misafirlikten kalkarken veya yeni bir yolculuğa çıkarken söylenen sıcak bir veda ve kararlılık sözüdür.",
+      "origin_en": "A warm Turkish parting phrase said when rising to leave, honoring purposeful forward motion.",
+      "example_tr": "Sohbet çok güzeldi ama artık kalkalım; yolcu yolunda gerek.",
+      "example_en": "The conversation was wonderful, yet we must head out; a traveler belongs on the road.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "fresh_start",
+        "effort"
+      ],
+      "related_ids": [
+        24,
+        56,
+        85
+      ]
+    },
+    {
+      "id": 90,
+      "slug": "erken-oten-horozun-basini-keserler",
+      "text_tr": "Erken öten horozun başını keserler.",
+      "literal_en": "They cut off the head of the rooster that crows too early.",
+      "meaning_tr": "Her sözün ve adımın doğru bir zamanı vardır; vakitsiz çıkıp ortamı bozan kişi zarar görür.",
+      "meaning_en": "Timing is everything—speaking or acting out of turn before the moment is ripe invites backlash.",
+      "origin_tr": "Köy hayatında gece yarısı zamansız öterek herkesi uyandıran horozlara dayanan mizahi bir uyarıdır.",
+      "origin_en": "Village humor drawn from roosters that disturb the household by crowing hours before dawn.",
+      "example_tr": "Haber kesinleşmeden duyuru yapma; erken öten horozun başını keserler.",
+      "example_en": "Don't announce the news before it's confirmed; the rooster that crows too early pays the price.",
+      "theme": "zaman",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "patience"
+      ],
+      "related_ids": [
+        69,
+        83,
+        20
+      ]
+    },
+    {
+      "id": 91,
+      "slug": "is-isten-gecmek",
+      "text_tr": "İş işten geçmek",
+      "literal_en": "For the matter to have passed beyond the deed",
+      "meaning_tr": "Bir durumu düzeltmek veya önlemek için uygun zamanın tamamen geride kalması.",
+      "meaning_en": "For it to be far too late to fix or prevent what has already happened.",
+      "origin_tr": "Fırsat penceresinin kapanmasını yalın bir Türkçe ikilemeyle anlatan köklü deyimdir.",
+      "origin_en": "A crisp Turkish idiom marking the point where the window to act has closed for good.",
+      "example_tr": "Hatasını anladığında artık iş işten geçmişti, tren çoktan kalkmıştı.",
+      "example_en": "By the time he realized his mistake it was too late—the train had already departed.",
+      "theme": "zaman",
+      "kind": "deyim",
+      "moods": [
+        "caution",
+        "hardship"
+      ],
+      "related_ids": [
+        73,
+        87,
+        96
+      ]
+    },
+    {
+      "id": 92,
+      "slug": "zamanla-yarismak",
+      "text_tr": "Zamanla yarışmak",
+      "literal_en": "To race against time",
+      "meaning_tr": "Sınırlı bir sürede önemli bir işi yetiştirmek için büyük bir hız ve odakla çalışmak.",
+      "meaning_en": "To work with intense urgency and focus to beat a tight deadline.",
+      "origin_tr": "Geçip giden dakikaları bir rakip gibi gören modern ve dinamik bir deyimdir.",
+      "origin_en": "Pictures ticking minutes as a rival runner during high-stakes efforts.",
+      "example_tr": "Kurtarma ekipleri kar bastırmadan yolu açmak için zamanla yarıştı.",
+      "example_en": "Rescue crews raced against time to clear the mountain pass before heavy snow hit.",
+      "theme": "zaman",
+      "kind": "deyim",
+      "moods": [
+        "effort",
+        "hardship"
+      ],
+      "related_ids": [
+        81,
+        82,
+        64
+      ]
+    },
+    {
+      "id": 93,
+      "slug": "saati-saatine-uymamak",
+      "text_tr": "Saati saatine uymamak",
+      "literal_en": "One's hour not matching the next hour",
+      "meaning_tr": "Ruh hali, kararı veya tavrı çok çabuk değişmek; tutarlı ve öngörülebilir olmamak.",
+      "meaning_en": "To be fickle and unpredictable, shifting moods or decisions from one hour to the next.",
+      "origin_tr": "Bir saatten diğerine bambaşka davranan kararsız mizaçları anlatmak için kullanılır.",
+      "origin_en": "Captures changeable temperaments that swing dramatically within the span of an hour.",
+      "example_tr": "Sabah çok neşeliydi, öğlen kızdı; onun saati saatine uymuyor.",
+      "example_en": "He was cheerful at breakfast and grumpy by noon; his moods never match from hour to hour.",
+      "theme": "zaman",
+      "kind": "deyim",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        25,
+        80,
+        95
+      ]
+    },
+    {
+      "id": 94,
+      "slug": "gun-saymak",
+      "text_tr": "Gün saymak",
+      "literal_en": "To count the days",
+      "meaning_tr": "Özlemle veya büyük bir heyecanla beklenen bir olayın gelmesini sabırsızlıkla izlemek.",
+      "meaning_en": "To eagerly count down the days until a longed-for arrival or milestone.",
+      "origin_tr": "Gurbet, askerlik veya kavuşma bekleyişlerinde takvim yapraklarını işaretleme geleneğinden gelir.",
+      "origin_en": "Born from marking calendar pages while awaiting reunion, travel, or homecoming.",
+      "example_tr": "Bahar tatilinde memlekete dönmek için şimdiden gün sayıyor.",
+      "example_en": "She is already counting the days until she returns to her hometown for spring break.",
+      "theme": "zaman",
+      "kind": "deyim",
+      "moods": [
+        "patience",
+        "fresh_start"
+      ],
+      "related_ids": [
+        3,
+        8,
+        95
+      ]
+    },
+    {
+      "id": 95,
+      "slug": "goz-acip-kapayincaya-kadar",
+      "text_tr": "Göz açıp kapayıncaya kadar",
+      "literal_en": "In the time it takes to open and close an eye",
+      "meaning_tr": "İnanılmaz derecede hızlı, neredeyse bir an içinde gerçekleşmek.",
+      "meaning_en": "In the blink of an eye—happening astonishingly fast.",
+      "origin_tr": "İnsanın en kısa doğal hareketi olan göz kırpmayı zaman ölçüsü yapan canlı bir deyimdir.",
+      "origin_en": "Uses the briefest human gesture—a blink—to measure startling speed or fleeting time.",
+      "example_tr": "Çocuklar göz açıp kapayıncaya kadar büyüyüp üniversiteye başladı.",
+      "example_en": "In the blink of an eye, the children grew up and headed off to university.",
+      "theme": "zaman",
+      "kind": "deyim",
+      "moods": [
+        "gratitude",
+        "fresh_start"
+      ],
+      "related_ids": [
+        94,
+        81,
+        85
+      ]
+    },
+    {
+      "id": 96,
+      "slug": "ati-alan-uskudari-gecti",
+      "text_tr": "Atı alan Üsküdar'ı geçti",
+      "literal_en": "The one who took the horse has already crossed Üsküdar",
+      "meaning_tr": "Fırsat elden kaçtı ve karşı taraf işini çoktan bitirdi; artık müdahale için çok geç.",
+      "meaning_en": "The ship has sailed—whoever acted first is long gone and it is too late to catch up.",
+      "origin_tr": "Köroğlu efsanesinde efsanevi Kırat'ı alıp İstanbul Boğazı'nın karşı yakası Üsküdar'a aşmasına dayanır.",
+      "origin_en": "Traces to folk hero Köroğlu escaping across the Bosphorus to Üsküdar on his famed steed.",
+      "example_tr": "Karar vermeyi haftalarca erteledik, şimdi atı alan Üsküdar'ı geçti.",
+      "example_en": "We stalled for weeks, and now the rider has already passed Üsküdar.",
+      "theme": "zaman",
+      "kind": "deyim",
+      "moods": [
+        "caution",
+        "hardship"
+      ],
+      "related_ids": [
+        91,
+        83,
+        85
+      ]
+    },
+    {
+      "id": 97,
+      "slug": "gozden-irak-olan-gonulden-de-irak-olur",
+      "text_tr": "Gözden ırak olan gönülden de ırak olur.",
+      "literal_en": "What is far from sight also grows far from the heart.",
+      "meaning_tr": "Uzun süre görüşülmeyen ve ilgilenilmeyen kimselerle duygusal bağ zamanla zayıflayabilir.",
+      "meaning_en": "Out of sight, out of mind—distance and long silence can slowly cool even warm affection.",
+      "origin_tr": "Eski Türkçede uzak anlamındaki 'ırak' sözcüğüyle göz ve gönül arasındaki ince bağı anlatır.",
+      "origin_en": "Uses the archaic Turkic word 'ırak' (distant) to link visual presence with closeness of heart.",
+      "example_tr": "Şehirler ayrı olsa da sık sık arayalım; gözden ırak olan gönülden de ırak olur.",
+      "example_en": "Even in different cities let's call often; far from sight can grow far from the heart.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "hardship"
+      ],
+      "related_ids": [
+        8,
+        103,
+        105
+      ]
+    },
+    {
+      "id": 98,
+      "slug": "gonul-ferman-dinlemez",
+      "text_tr": "Gönül ferman dinlemez.",
+      "literal_en": "The heart obeys no imperial decree.",
+      "meaning_tr": "Sevgi ve derin duygular dışarıdan gelen yasaklarla, kurallarla ya da emirlerle engellenemez.",
+      "meaning_en": "The heart follows its own truth and cannot be commanded by edicts or outside rules.",
+      "origin_tr": "Osmanlı padişahlarının kesin buyruğu 'ferman' karşısında bile gönlün özgürlüğünü vurgular.",
+      "origin_en": "Contrasts the Ottoman sultan's absolute 'ferman' (decree) with the untamable freedom of love.",
+      "example_tr": "Herkes vazgeçmesini söyledi ama sevdasından dönmedi; gönül ferman dinlemez.",
+      "example_en": "Everyone told her to walk away, yet she stayed true; the heart obeys no decree.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "wise_words"
+      ],
+      "related_ids": [
+        99,
+        104,
+        105
+      ]
+    },
+    {
+      "id": 99,
+      "slug": "iki-gonul-bir-olunca-samanlik-seyran-olur",
+      "text_tr": "İki gönül bir olunca samanlık seyran olur.",
+      "literal_en": "When two hearts become one, even a hayloft becomes a grand promenade.",
+      "meaning_tr": "Birbirini içtenlikle seven insanlar için en mütevazı yer bile saray kadar güzel ve huzurludur.",
+      "meaning_en": "Where two hearts are truly united, even the humblest shelter feels like paradise.",
+      "origin_tr": "Anadolu'nun sade samanlığını Osmanlı şenlik alanı 'seyran' ile karşılaştıran romantik bir atasözüdür.",
+      "origin_en": "Transforms a humble village hayloft into an Ottoman pleasure garden through genuine love.",
+      "example_tr": "Küçücük bir evde ama büyük bir mutlulukla yaşıyorlar; iki gönül bir olunca samanlık seyran olur.",
+      "example_en": "They live joyfully in a tiny flat; when two hearts unite, a hayloft becomes a palace.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "gratitude",
+        "friendship"
+      ],
+      "related_ids": [
+        98,
+        104,
+        44
+      ]
+    },
+    {
+      "id": 100,
+      "slug": "gonul-ne-kahve-ister-ne-kahvehane",
+      "text_tr": "Gönül ne kahve ister ne kahvehane, gönül sohbet ister kahve bahane.",
+      "literal_en": "The heart wants neither coffee nor coffeehouse; the heart longs for conversation, coffee is the excuse.",
+      "meaning_tr": "İnsanın asıl aradığı ikram ya da mekân değil, samimi bir dostla gönülden sohbet etmektir.",
+      "meaning_en": "What the soul truly craves is warm companionship and conversation; the cup of coffee is just the pretext.",
+      "origin_tr": "16. yüzyıldan bu yana İstanbul ve Anadolu kahvehanelerinin duvarlarını süsleyen meşhur beyittir.",
+      "origin_en": "A beloved couplet adorning Turkish coffeehouses since the 16th century, celebrating fellowship.",
+      "example_tr": "İstersen sadece bir bardak su içelim, maksat buluşmak; gönül sohbet ister, kahve bahane.",
+      "example_en": "Even a glass of water is fine, let's just meet; the heart wants conversation, coffee is the excuse.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        36,
+        47,
+        108
+      ]
+    },
+    {
+      "id": 101,
+      "slug": "ates-dustugu-yeri-yakar",
+      "text_tr": "Ateş düştüğü yeri yakar.",
+      "literal_en": "Fire burns the exact place where it falls.",
+      "meaning_tr": "Bir acıyı başkaları ne kadar paylaşmaya çalışsa da onun yakıcı ağırlığını en derinden yaşayanın kendisi bilir.",
+      "meaning_en": "Others may sympathize, yet only the person struck by loss feels the full sear of the grief.",
+      "origin_tr": "Ocaktan sıçrayan közün yalnızca değdiği noktayı kavurması gibi sade ve derin bir empati atasözüdür.",
+      "origin_en": "A poignant empathy proverb comparing personal grief to an ember scorching where it lands.",
+      "example_tr": "Dışarıdan teselli etmek kolay ama ateş düştüğü yeri yakar.",
+      "example_en": "Offering comfort from the outside is easy, yet fire truly burns where it falls.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "hardship",
+        "wise_words"
+      ],
+      "related_ids": [
+        15,
+        106,
+        108
+      ]
+    },
+    {
+      "id": 102,
+      "slug": "bicak-yarasi-gecer-dil-yarasi-gecmez",
+      "text_tr": "Bıçak yarası geçer, dil yarası geçmez.",
+      "literal_en": "A knife wound heals, a wound of the tongue does not.",
+      "meaning_tr": "Bedensel acılar zamanla iyileşir ama kırıcı, incitici sözlerin gönülde bıraktığı iz yıllarca silinmez.",
+      "meaning_en": "Physical cuts mend in time, whereas cruel words leave scars on the heart that linger for years.",
+      "origin_tr": "Anadolu irfanında gönül kırmaktan sakınmayı öğütleyen en çarpıcı söz ahlakı atasözüdür.",
+      "origin_en": "A cornerstone of Anatolian speech ethics warning how much deeper words cut than steel.",
+      "example_tr": "Öfkeli anında kırıcı konuşma; bıçak yarası geçer, dil yarası geçmez.",
+      "example_en": "Hold back harsh words in anger; a knife wound heals, a tongue wound stays.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "caution"
+      ],
+      "related_ids": [
+        21,
+        25,
+        107
+      ]
+    },
+    {
+      "id": 103,
+      "slug": "goz-gormeyince-gonul-katlanir",
+      "text_tr": "Göz görmeyince gönül katlanır.",
+      "literal_en": "When the eye does not see, the heart endures.",
+      "meaning_tr": "İnsanı üzen veya özlem duyduğu şeyler sürekli göz önünde olmazsa katlanmak daha kolaylaşır.",
+      "meaning_en": "Absence softens constant ache—what stays out of sight becomes easier for the heart to bear.",
+      "origin_tr": "Ayrılık ve gurbet acısını hafifleten insan psikolojisini yalın bir gözlemle aktarır.",
+      "origin_en": "A quiet psychological observation on how distance helps the heart cope with separation.",
+      "example_tr": "Uzağa taşınınca eski alışkanlıklarını özlese de alıştı; göz görmeyince gönül katlanır.",
+      "example_en": "Moving away was hard at first, yet she adjusted; what the eye stops seeing, the heart endures.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "hardship"
+      ],
+      "related_ids": [
+        97,
+        16,
+        15
+      ]
+    },
+    {
+      "id": 104,
+      "slug": "gonul-kimi-severse-guzel-odur",
+      "text_tr": "Gönül kimi severse güzel odur.",
+      "literal_en": "Whomever the heart loves, that one is the beautiful one.",
+      "meaning_tr": "Güzellik dış ölçülerde değil, seven insanın bakışında ve kalbindeki muhabbettedir.",
+      "meaning_en": "True beauty is not measured by outside standards; it lives in the eyes of a loving heart.",
+      "origin_tr": "Yunus Emre ve halk ozanlarının sevgiyle bakan göz geleneğini yansıtan zarif bir atasözüdür.",
+      "origin_en": "Echoes Anatolian folk poets who taught that affection itself creates beauty.",
+      "example_tr": "Başkalarının ne dediğine bakma, mutluysan yeter; gönül kimi severse güzel odur.",
+      "example_en": "Never mind outside chatter; whoever the heart cherishes is the fairest of all.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "gratitude",
+        "friendship"
+      ],
+      "related_ids": [
+        98,
+        99,
+        105
+      ]
+    },
+    {
+      "id": 105,
+      "slug": "kalpten-kalbe-yol-vardir",
+      "text_tr": "Kalpten kalbe yol vardır.",
+      "literal_en": "There is a road from heart to heart.",
+      "meaning_tr": "İçtenlikle beslenen sevgi, samimiyet ve iyi niyet sözsüz biçimde bile karşı tarafın kalbine ulaşır.",
+      "meaning_en": "Sincere affection and goodwill find an unseen path straight to another person's heart.",
+      "origin_tr": "Anadolu tasavvufunda gönüller arasındaki görünmez muhabbet bağını anlatan klasik bir sözdür.",
+      "origin_en": "Rooted in Anatolian mysticism, describing the invisible resonance between sincere hearts.",
+      "example_tr": "Tam seni düşünürken telefonun çaldı; gerçekten kalpten kalbe yol vardır.",
+      "example_en": "I was just thinking of you when you called; there truly is a road from heart to heart.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        8,
+        97,
+        104
+      ]
+    },
+    {
+      "id": 106,
+      "slug": "el-elin-esegini-turku-cagirarak-arar",
+      "text_tr": "El elin eşeğini türkü çağırarak arar.",
+      "literal_en": "A stranger searches for another's donkey while singing folk songs.",
+      "meaning_tr": "Başkası insanın derdine kendisi kadar candan ve telaşla eğilmez; kişi kendi işinin peşine düşmelidir.",
+      "meaning_en": "Outsiders rarely share the urgency of your own crisis—handle what matters most yourself.",
+      "origin_tr": "Kaybolan hayvanını yana yakıla arayan köylü ile kayıtsız komşuyu karşılaştıran Anadolu mizahıdır.",
+      "origin_en": "Wry village humor contrasting an anxious owner with a carefree helper humming along.",
+      "example_tr": "Kendi başvurunu bizzat takip et; el elin eşeğini türkü çağırarak arar.",
+      "example_en": "Follow up on your own application personally; a stranger hunts your lost donkey humming a tune.",
+      "theme": "gonul",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "caution"
+      ],
+      "related_ids": [
+        101,
+        58,
+        76
+      ]
+    },
+    {
+      "id": 107,
+      "slug": "gonul-koymak",
+      "text_tr": "Gönül koymak",
+      "literal_en": "To set one's heart aside (in quiet hurt)",
+      "meaning_tr": "Sevdiği bir kimseden beklediği ilgiyi veya inceliği göremeyince sessizce kırılmak, gücenmek.",
+      "meaning_en": "To feel quietly hurt or gently offended by someone you care about.",
+      "origin_tr": "Öfkeden çok nazik bir kırgınlığı ifade eden Türkçeye özgü en duygusal gönül deyimlerindendir.",
+      "origin_en": "A uniquely tender Turkish idiom expressing soft disappointment rather than loud anger.",
+      "example_tr": "Düğüne haber vermediğin için sana biraz gönül koymuş, bir arayıp konuş.",
+      "example_en": "She felt quietly hurt you didn't invite her to the wedding—give her a call.",
+      "theme": "gonul",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "hardship"
+      ],
+      "related_ids": [
+        111,
+        102,
+        14
+      ]
+    },
+    {
+      "id": 108,
+      "slug": "icini-dokmek",
+      "text_tr": "İçini dökmek",
+      "literal_en": "To pour out one's inside",
+      "meaning_tr": "Uzun süredir biriktirdiği dertleri, sevinçleri ve duyguları güvendiği birine açıkça anlatıp rahatlamak.",
+      "meaning_en": "To open up and pour out pent-up worries or feelings to a trusted confidant.",
+      "origin_tr": "Dolu bir kabı boşaltarak hafifleme imgesini duygusal ferahlıkla birleştirir.",
+      "origin_en": "Likens emotional relief to emptying an overflowing vessel with someone safe.",
+      "example_tr": "Çay eşliğinde saatlerce sohbet edip içini dökünce yüzü güldü.",
+      "example_en": "After hours over tea pouring her heart out, her smile finally returned.",
+      "theme": "gonul",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "hardship"
+      ],
+      "related_ids": [
+        100,
+        109,
+        101
+      ]
+    },
+    {
+      "id": 109,
+      "slug": "yuregine-su-serpilmek",
+      "text_tr": "Yüreğine su serpilmek",
+      "literal_en": "Cool water sprinkled upon one's heart",
+      "meaning_tr": "Büyük bir kaygı veya korkunun ardından gelen iyi haberle derin bir ferahlık duymak.",
+      "meaning_en": "To feel a sudden wave of soothing relief after tense worry or fear.",
+      "origin_tr": "Kavurucu yaz sıcağında toprağa serpilen serin suyun verdiği ferahlığı yüreğe taşır.",
+      "origin_en": "Carries the sensation of cool water sprinkled on sun-baked earth straight to an anxious heart.",
+      "example_tr": "Doktor sonuçların temiz olduğunu söyleyince hepimizin yüreğine su serpildi.",
+      "example_en": "When the doctor said the tests were clear, cool water washed over all our hearts.",
+      "theme": "gonul",
+      "kind": "deyim",
+      "moods": [
+        "gratitude",
+        "hardship"
+      ],
+      "related_ids": [
+        108,
+        4,
+        11
+      ]
+    },
+    {
+      "id": 110,
+      "slug": "goz-bebegi-gibi-saklamak",
+      "text_tr": "Göz bebeği gibi saklamak",
+      "literal_en": "To guard like the pupil of one's eye",
+      "meaning_tr": "Çok sevilen veya paha biçilmez görülen bir kişiyi ya da emaneti büyük bir özenle korumak.",
+      "meaning_en": "To cherish and protect someone or something precious with the utmost tenderness.",
+      "origin_tr": "İnsanın bedendeki en hassas ve kıymetli noktası olan göz bebeğini sevgi ölçütü yapar.",
+      "origin_en": "Uses the eye's delicate pupil as the highest measure of devotion and protective care.",
+      "example_tr": "Büyükannesinden kalan el yazması defteri göz bebeği gibi saklıyor.",
+      "example_en": "She guards her grandmother's handwritten notebook like the pupil of her own eye.",
+      "theme": "gonul",
+      "kind": "deyim",
+      "moods": [
+        "gratitude",
+        "friendship"
+      ],
+      "related_ids": [
+        99,
+        104,
+        36
+      ]
+    },
+    {
+      "id": 111,
+      "slug": "gonlunu-almak",
+      "text_tr": "Gönlünü almak",
+      "literal_en": "To win back someone's heart",
+      "meaning_tr": "Kırılan veya üzülen bir kimseyi tatlı söz, özür ya da zarif bir jestle yeniden mutlu etmek.",
+      "meaning_en": "To mend hurt feelings and restore warmth through sincere apology or thoughtful kindness.",
+      "origin_tr": "İlişkilerde onarım ve nezaketi ön plana çıkaran Türk nezaket kültürünün temel deyimlerindendir.",
+      "origin_en": "Embodies Turkish relational grace—actively tending and healing a bruised heart.",
+      "example_tr": "Geç kaldığı için bir demet çiçek alıp arkadaşının gönlünü aldı.",
+      "example_en": "To make up for being late, he brought flowers and won back his friend's smile.",
+      "theme": "gonul",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        107,
+        21,
+        30
+      ]
+    },
+    {
+      "id": 112,
+      "slug": "icinde-ukde-kalmak",
+      "text_tr": "İçinde ukde kalmak",
+      "literal_en": "For a knot to remain inside one's heart",
+      "meaning_tr": "Çok arzuladığı halde gerçekleştiremediği bir şeyin gönlünde tatlı-acı bir eksiklik olarak kalması.",
+      "meaning_en": "To carry a lingering wistful longing for an unfulfilled dream.",
+      "origin_tr": "Düğüm anlamına gelen 'ukde' sözcüğüyle tamamlanmamış hayallerin yürekte bıraktığı izi anlatır.",
+      "origin_en": "Built on 'ukde' (a tight knot), capturing the quiet ache of a road never taken.",
+      "example_tr": "Gençliğinde keman çalmayı öğrenemediği için hep içinde ukde kalmıştı, şimdi kursa başladı.",
+      "example_en": "Never learning the violin stayed a knot in his heart, so he finally signed up for lessons.",
+      "theme": "gonul",
+      "kind": "deyim",
+      "moods": [
+        "fresh_start",
+        "hardship"
+      ],
+      "related_ids": [
+        108,
+        94,
+        89
+      ]
+    },
+    {
+      "id": 113,
+      "slug": "ruzgar-eken-firtina-bicer",
+      "text_tr": "Rüzgâr eken fırtına biçer.",
+      "literal_en": "One who sows wind reaps a storm.",
+      "meaning_tr": "Küçük kötülükler, kavgalar veya sorumsuzluklar başlatan kişi sonunda çok daha büyük felaketlerle yüzleşir.",
+      "meaning_en": "Stirring up small recklessness or malice brings back a tempest far worse than you started.",
+      "origin_tr": "Hafif esintinin büyüyüp yıkıcı kasırgaya dönüşmesi üzerinden sebep-sonuç yasasını hatırlatır.",
+      "origin_en": "A dramatic weather metaphor warning how minor provocations escalate into full storms.",
+      "example_tr": "Yıllarca ekip içinde dedikodu yaydı, sonunda kimse güvenmedi; rüzgâr eken fırtına biçer.",
+      "example_en": "He spread rumors for years until nobody trusted him; sow the wind and reap the storm.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        26,
+        118,
+        125
+      ]
+    },
+    {
+      "id": 114,
+      "slug": "bir-cicekle-yaz-gelmez",
+      "text_tr": "Bir çiçekle yaz gelmez.",
+      "literal_en": "Summer does not arrive with a single flower.",
+      "meaning_tr": "Tek bir olumlu belirtiye bakarak işin tamamen düzeldiğine veya büyük bir değişimin gerçekleştiğine karar verilmez.",
+      "meaning_en": "One encouraging sign is not enough to declare lasting success or a full change of season.",
+      "origin_tr": "Bahar başında erken açan tek bir kır çiçeğine aldanıp kışın bittiğini sanmamak gerektiğini anlatır.",
+      "origin_en": "Observes that a lone early wildflower does not mean frost has truly given way to summer.",
+      "example_tr": "İlk ay satışlar arttı ama istikrarı görmeliyiz; bir çiçekle yaz gelmez.",
+      "example_en": "Sales rose in month one, yet we need steady proof; a single flower does not make summer.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "caution"
+      ],
+      "related_ids": [
+        69,
+        121,
+        1
+      ]
+    },
+    {
+      "id": 115,
+      "slug": "gunes-balcikla-sivanmaz",
+      "text_tr": "Güneş balçıkla sıvanmaz.",
+      "literal_en": "The sun cannot be plastered over with mud.",
+      "meaning_tr": "Apaçık ortada olan gerçekler, hakikatin ışık gibi parlayan gücü yalan ve karalamayla gizlenemez.",
+      "meaning_en": "Unmistakable truth shines like daylight and can never be smeared over or hidden by lies.",
+      "origin_tr": "Anadolu'da kerpiç duvarı çamurla sıvama işini güneşe uygulamaya kalkmanın imkânsızlığını hicveder.",
+      "origin_en": "Draws on mud-plastering village walls to mock any futile attempt to cover up radiant truth.",
+      "example_tr": "Gerçek belgeler ortaya çıkınca tüm söylentiler sustu; güneş balçıkla sıvanmaz.",
+      "example_en": "Once the real records came out, the rumors died; you cannot plaster over the sun with mud.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "wise_words",
+        "hardship"
+      ],
+      "related_ids": [
+        11,
+        118,
+        27
+      ]
+    },
+    {
+      "id": 116,
+      "slug": "meyve-veren-agac-taslanir",
+      "text_tr": "Meyve veren ağaç taşlanır.",
+      "literal_en": "The tree that bears fruit gets pelted with stones.",
+      "meaning_tr": "Başarılı, üretken ve değerli işler ortaya koyan insanlar her zaman kıskançlık ve eleştiriye maruz kalır.",
+      "meaning_en": "Productive, successful people inevitably attract envy and criticism, while idle ones go unnoticed.",
+      "origin_tr": "Köy yollarındaki meyveli ağaçların dallarına meyve düşürmek için taş atılması gözleminden doğmuştur.",
+      "origin_en": "Comes from passersby tossing stones up at fruit-laden branches while ignoring barren trees.",
+      "example_tr": "Ödül alınca haksız eleştiriler arttı ama moralini bozma; meyve veren ağaç taşlanır.",
+      "example_en": "Unfair critiques grew after her award, yet stay proud; only the fruit-bearing tree gets stoned.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "hardship",
+        "effort",
+        "wise_words"
+      ],
+      "related_ids": [
+        50,
+        121,
+        27
+      ]
+    },
+    {
+      "id": 117,
+      "slug": "yuvarlanan-tas-yosun-tutmaz",
+      "text_tr": "Yuvarlanan taş yosun tutmaz.",
+      "literal_en": "A rolling stone gathers no moss.",
+      "meaning_tr": "Sürekli hareket eden ve çalışan kişi tembelleşmez; öte yandan durmadan daldan dala atlayan da kök salamaz.",
+      "meaning_en": "Constant motion keeps one lively, yet shifting endlessly without settling prevents deep roots.",
+      "origin_tr": "Akarsu yatağında durmadan sürüklenen çakılların üzerinde yosun bitmemesi gözleminden doğmuştur.",
+      "origin_en": "Observed along Anatolia's rushing streams where tumbling river pebbles never grow moss.",
+      "example_tr": "Hem dinç kalmak hem de bir alanda ustalaşmak için denge şart; yuvarlanan taş yosun tutmaz.",
+      "example_en": "Balance staying active with putting down roots; a rolling stone gathers no moss.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "effort",
+        "wise_words"
+      ],
+      "related_ids": [
+        50,
+        9,
+        10
+      ]
+    },
+    {
+      "id": 118,
+      "slug": "ates-olmayan-yerden-duman-cikmaz",
+      "text_tr": "Ateş olmayan yerden duman çıkmaz.",
+      "literal_en": "Smoke does not rise where there is no fire.",
+      "meaning_tr": "Ortada sürekli konuşulan bir söylenti veya belirti varsa bunun arkasında mutlaka bir gerçek payı bulunur.",
+      "meaning_en": "Where persistent rumors or warning signs appear, there is almost always an underlying cause.",
+      "origin_tr": "Uzak tepelerden yükselen dumanın mutlaka bir ocak veya yangına işaret etmesinden gelir.",
+      "origin_en": "Rooted in reading distant hills: rising smoke always signals a real flame beneath.",
+      "example_tr": "Bu kadar çok kişi aynı sorundan söz ediyorsa inceleyelim; ateş olmayan yerden duman çıkmaz.",
+      "example_en": "If so many people mention the same issue, let's check; no smoke rises without fire.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "caution",
+        "wise_words"
+      ],
+      "related_ids": [
+        115,
+        72,
+        113
+      ]
+    },
+    {
+      "id": 119,
+      "slug": "kurt-dumanli-havayi-sever",
+      "text_tr": "Kurt dumanlı havayı sever.",
+      "literal_en": "The wolf loves foggy weather.",
+      "meaning_tr": "Kötü niyetli ve fırsatçı kimseler karışıklık, belirsizlik ve kargaşa ortamlarından yararlanmayı bekler.",
+      "meaning_en": "Opportunists thrive in confusion and murky conditions where oversight breaks down.",
+      "origin_tr": "Yayla çobanlarının sisli havalarda sürüyü kurtlara karşı daha sıkı kollamasından doğmuştur.",
+      "origin_en": "Born from Anatolian highland shepherds guarding flocks extra closely whenever fog rolls in.",
+      "example_tr": "Kuralları açık ve şeffaf koyalım ki kimse suistimal etmesin; kurt dumanlı havayı sever.",
+      "example_en": "Let's keep the rules crystal clear so no one exploits confusion; the wolf loves foggy weather.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "caution"
+      ],
+      "related_ids": [
+        70,
+        124,
+        128
+      ]
+    },
+    {
+      "id": 120,
+      "slug": "denize-dusen-yilana-sarilir",
+      "text_tr": "Denize düşen yılana sarılır.",
+      "literal_en": "One who falls into the sea clings even to a snake.",
+      "meaning_tr": "Çaresiz kalan ve büyük tehlikeye düşen insan kurtulmak için tehlikeli ya da umulmadık çözümlere bile tutunur.",
+      "meaning_en": "In moments of desperation, people grab onto even risky lifelines to survive.",
+      "origin_tr": "Boğulma anında insanın dal sandığı yılana bile sarılması imgesinden gelen güçlü bir deniz atasözüdür.",
+      "origin_en": "A dramatic maritime image of a drowning person grasping anything afloat, even a serpent.",
+      "example_tr": "Başka çaresi kalmayınca yüksek faizli krediye razı oldu; denize düşen yılana sarılır.",
+      "example_en": "Left with no other option, he took the costly loan; someone drowning clings even to a snake.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "hardship",
+        "caution"
+      ],
+      "related_ids": [
+        125,
+        68,
+        74
+      ]
+    },
+    {
+      "id": 121,
+      "slug": "dikensiz-gul-olmaz",
+      "text_tr": "Dikensiz gül olmaz.",
+      "literal_en": "There is no rose without thorns.",
+      "meaning_tr": "Hayattaki her güzel ve değerli şeyin yanında katlanılması gereken ufak zorlukları da vardır.",
+      "meaning_en": "Every beautiful and worthwhile thing in life comes paired with a few inevitable thorns.",
+      "origin_tr": "Gül bahçelerinin zarafeti ile dikenlerinin ayrılmazlığını yaşam felsefesine dönüştürür.",
+      "origin_en": "Turns the inseparable pairing of rose petals and thorns into a calm philosophy of acceptance.",
+      "example_tr": "Yeni işinin yoğun günleri de var ama seviyor; ne de olsa dikensiz gül olmaz.",
+      "example_en": "Her new job has hectic days too, yet she loves it; no rose blooms without thorns.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "patience",
+        "gratitude"
+      ],
+      "related_ids": [
+        2,
+        114,
+        116
+      ]
+    },
+    {
+      "id": 122,
+      "slug": "uzum-uzume-baka-baka-kararir",
+      "text_tr": "Üzüm üzüme baka baka kararır.",
+      "literal_en": "Grape turns dark by looking at grape.",
+      "meaning_tr": "Bir arada uzun süre vakit geçiren insanlar farkında olmadan birbirlerinin huyunu ve alışkanlıklarını kapar.",
+      "meaning_en": "People who spend their days together gradually absorb one another's habits and outlook.",
+      "origin_tr": "Salkımdaki üzüm tanelerinin güneş altında peş peşe olgunlaşıp renk almasından doğmuştur.",
+      "origin_en": "From Anatolian vineyards where grapes on the same cluster ripen and darken side by side.",
+      "example_tr": "Aynı ofiste çalışa çalışa ikisi de aynı deyimleri kullanmaya başladı; üzüm üzüme baka baka kararır.",
+      "example_en": "Sharing an office, they picked up each other's phrases; grapes darken looking at one another.",
+      "theme": "doga",
+      "kind": "atasozu",
+      "moods": [
+        "friendship",
+        "wise_words"
+      ],
+      "related_ids": [
+        40,
+        39,
+        17
+      ]
+    },
+    {
+      "id": 123,
+      "slug": "havadan-sudan-konusmak",
+      "text_tr": "Havadan sudan konuşmak",
+      "literal_en": "To talk of air and water",
+      "meaning_tr": "Ciddi meselelere girmeden günlük, hafif ve rahatlatıcı konulardan sohbet etmek.",
+      "meaning_en": "To make light, easy small talk without diving into heavy topics.",
+      "origin_tr": "İnsanların buluştuğunda önce hava durumundan ve doğadan söz açması alışkanlığından gelir.",
+      "origin_en": "Reflects the universal habit of warming up a conversation by chatting about the weather.",
+      "example_tr": "İş konuşmaya başlamadan önce bir kahve içip havadan sudan konuştuk.",
+      "example_en": "Before talking business, we had coffee and chatted lightly about this and that.",
+      "theme": "doga",
+      "kind": "deyim",
+      "moods": [
+        "friendship",
+        "gratitude"
+      ],
+      "related_ids": [
+        100,
+        36,
+        47
+      ]
+    },
+    {
+      "id": 124,
+      "slug": "goz-gozu-gormemek",
+      "text_tr": "Göz gözü görmemek",
+      "literal_en": "Eye not seeing eye",
+      "meaning_tr": "Yoğun sis, karanlık, tipi veya karmaşa yüzünden önünü ve çevresini hiç görememek.",
+      "meaning_en": "To have zero visibility due to dense fog, blizzard, darkness, or utter chaos.",
+      "origin_tr": "Anadolu kışlarında bastıran tipi ve yoğun sisin görüşü tamamen kesmesinden dile yerleşmiştir.",
+      "origin_en": "Born in harsh Anatolian winters when blizzards or fog blot out even the person beside you.",
+      "example_tr": "Bolu Dağı'nda sis öyle çöktü ki resmen göz gözü görmüyordu.",
+      "example_en": "Fog rolled over Mount Bolu so thickly that you literally couldn't see a hand in front of you.",
+      "theme": "doga",
+      "kind": "deyim",
+      "moods": [
+        "hardship",
+        "caution"
+      ],
+      "related_ids": [
+        119,
+        125,
+        32
+      ]
+    },
+    {
+      "id": 125,
+      "slug": "yagmurdan-kacarken-doluya-tutulmak",
+      "text_tr": "Yağmurdan kaçarken doluya tutulmak",
+      "literal_en": "To get caught in hail while fleeing the rain",
+      "meaning_tr": "Küçük bir sıkıntıdan kurtulmaya çalışırken çok daha büyük ve ağır bir sorunla karşılaşmak.",
+      "meaning_en": "To jump out of the frying pan into the fire—escaping a mild nuisance only to hit a worse ordeal.",
+      "origin_tr": "Fırtınalı havada sığınacak yer ararken yağmurdan beter dolu yağışına yakalanma deneyimine dayanır.",
+      "origin_en": "Captures the bad luck of dodging a shower only to be pelted by a sudden hailstorm.",
+      "example_tr": "Trafikten kaçıp ara sokağa girdik ama yol kapalıydı; yağmurdan kaçarken doluya tutulduk.",
+      "example_en": "We ducked off the main road to beat traffic and hit a roadblock—fleeing rain straight into hail.",
+      "theme": "doga",
+      "kind": "deyim",
+      "moods": [
+        "hardship",
+        "caution"
+      ],
+      "related_ids": [
+        120,
+        113,
+        127
+      ]
+    },
+    {
+      "id": 126,
+      "slug": "akintiya-kurek-cekmek",
+      "text_tr": "Akıntıya kürek çekmek",
+      "literal_en": "To row against the current",
+      "meaning_tr": "Gerçekleşmesi neredeyse imkânsız bir iş için boşuna enerji ve zaman tüketmek.",
+      "meaning_en": "To exhaust yourself fighting an unstoppable force or pursuing a futile cause.",
+      "origin_tr": "Boğaz sularında güçlü akıntıya karşı kayıkla ilerlemeye çalışmanın beyhudeliğinden doğmuştur.",
+      "origin_en": "Evokes boatmen on the swift Bosphorus currents burning strength while barely moving an inch.",
+      "example_tr": "Eski yöntemi zorlamak yerine yenisine geçelim; akıntıya kürek çekmenin anlamı yok.",
+      "example_en": "Let's adopt the new method instead of forcing the old one; no use rowing against the current.",
+      "theme": "doga",
+      "kind": "deyim",
+      "moods": [
+        "wise_words",
+        "effort"
+      ],
+      "related_ids": [
+        86,
+        58,
+        9
+      ]
+    },
+    {
+      "id": 127,
+      "slug": "pirince-giderken-evdeki-bulgurdan-olmak",
+      "text_tr": "Pirince giderken evdeki bulgurdan olmak",
+      "literal_en": "To lose the bulgur at home while going after rice",
+      "meaning_tr": "Daha iyisini veya fazlasını elde etme hırsıyla elindeki mevcut ve güvenli imkânı da kaybetmek.",
+      "meaning_en": "To lose what you already safely possess while greedily chasing something fancier.",
+      "origin_tr": "Anadolu sofralarının temel gıdası bulgur ile daha nadir bulunan pirinç arasındaki kıyaslamadan doğmuştur.",
+      "origin_en": "Contrasts dependable Anatolian bulgur with pricier rice to caution against overreaching.",
+      "example_tr": "Sağlam işini kesinleşmemiş bir vaat için bıraktı; pirince giderken evdeki bulgurdan oldu.",
+      "example_en": "He quit his steady job on an unconfirmed promise—chasing rice and losing the bulgur at home.",
+      "theme": "doga",
+      "kind": "deyim",
+      "moods": [
+        "caution",
+        "gratitude"
+      ],
+      "related_ids": [
+        66,
+        75,
+        125
+      ]
+    },
+    {
+      "id": 128,
+      "slug": "saman-altindan-su-yurutmek",
+      "text_tr": "Saman altından su yürütmek",
+      "literal_en": "To run water underneath the straw",
+      "meaning_tr": "Dışarıdan masum ve sakin görünürken kimseye sezdirmeden gizli işler, oyunlar çevirmek.",
+      "meaning_en": "To plot or scheme quietly behind the scenes while keeping an innocent surface.",
+      "origin_tr": "Kuru saman örtüsünün altından sessizce sızan suyun fark edilmeden etki etmesine benzetilmiştir.",
+      "origin_en": "Images water sneaking silently beneath dry straw, working unseen until the ground gives way.",
+      "example_tr": "Hiç sesini çıkarmıyor ama saman altından su yürütüyor, dikkatli olmak lazım.",
+      "example_en": "He stays completely quiet on the surface yet runs water under the straw—stay watchful.",
+      "theme": "doga",
+      "kind": "deyim",
+      "moods": [
+        "caution"
+      ],
+      "related_ids": [
+        119,
+        70,
+        79
+      ]
+    }
+  ]
+}
