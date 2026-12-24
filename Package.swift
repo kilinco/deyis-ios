@@ -13,6 +13,10 @@ let package = Package(
             name: "DeyisCore",
             targets: ["DeyisCore"]
         ),
+        .library(
+            name: "DeyisUI",
+            targets: ["DeyisUI"]
+        ),
     ],
     dependencies: [],
     targets: [
@@ -23,9 +27,17 @@ let package = Package(
                 .process("Resources"),
             ]
         ),
+        .target(
+            name: "DeyisUI",
+            dependencies: ["DeyisCore"]
+        ),
         .testTarget(
             name: "DeyisCoreTests",
             dependencies: ["DeyisCore"]
+        ),
+        .testTarget(
+            name: "DeyisUITests",
+            dependencies: ["DeyisUI", "DeyisCore"]
         ),
     ]
 )
